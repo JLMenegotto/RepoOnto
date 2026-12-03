@@ -26,7 +26,7 @@
 	  bim:Info "Norma-Referência-02: -"@pt ;
 	  bim:Info "Norma-Referência-03: -"@pt ;
 	  bim:Info "Observações: Ontologia para incorporar tubulações."@pt ;
-	  bim:Info "DataHora: 02/12/2026 19:00:30"@pt ;
+	  bim:Info "DataHora: 03/12/2026 11:22:41"@pt ;
 	  bim:Info "Advertência: Algumas traduções podem precisar de revisão."@pt ;
 	  bim:Info "Aviso: Algunas traducciones pueden necesitar revisión."@es ;
 	  bim:Info "Alert: Some translations may need revision."@en ;
@@ -70184,5 +70184,5 @@ bim:zona.pública   rdf:type  owl:DatatypeProperty ;
 
 #################################################################
 ##  Fim da Ontologia Tubulacao
-##  Criada em 02/12/2026 19:00:35
+##  Criada em 03/12/2026 11:22:52
 #################################################################
