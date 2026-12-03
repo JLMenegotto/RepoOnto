@@ -24,7 +24,7 @@ Ontology:  <https://github.com/JLMenegotto/RepoOnto#SINAPI>
 	Annotations: bim:Info "Norma-Referência-02: -"@pt
 	Annotations: bim:Info "Norma-Referência-03: -"@pt
 	Annotations: bim:Info "Observações: Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil. Códigos para orçamentação das tabelas de Abril de 2026."@pt
-	Annotations: bim:Info "DataHora: 02/12/2026 14:34:52"@pt
+	Annotations: bim:Info "DataHora: 03/12/2026 11:16:00"@pt
 	Annotations: bim:Info "Advertência: Os dados são fornecidos pela SINAPI - Sistema Nacional de Pesquisa de Custos e Índices da Construção Civil"@pt
 	Annotations: bim:Info "Aviso: Los datos son proporcionados por SINAPI - Sistema Nacional de Investigación sobre Costes e Índices de Construcción Civil"@es
 	Annotations: bim:Info "Alert: The data are provided by SINAPI - Sistema Nacional de Investigación sobre Costes e Indices de Construcción Civil"@en
@@ -1686,6 +1686,114 @@ Class: bim:Superelevação
 	SubClassOf: bim:Marcos
 
 
+Class: bim:Localizações
+	Annotations: bim:Info "Localizações"@pt
+	SubClassOf: bim:Fronteiras
+
+
+Class: bim:Posição.GEO
+	Annotations: bim:Info "Posição GEO"@pt
+	SubClassOf: bim:Localizações
+
+
+Class: bim:Geo.CRS
+	Annotations: bim:Info "Geo.CRS"@pt
+	Annotations: bim:Definição "Especifica a posição geográfica do projeto. Usada para localizar no sistema Lat-Long-Alt (Adicionada para usar com IFC4 em diante)."@pt
+	Annotations: bim:Definición "Especifica la posición geográfica del proyecto. Se utiliza para localizar en el sistema Lat-Long-Alt (Añadido para su uso con IFC4 y versiones posteriores)."@es
+	Annotations: bim:Definition "Specifies the geographic position of the project. Used to locate in the Lat-Long-Alt system (Added for use with IFC4 and later)."@en
+	Annotations: bim:Natureza "Fronteiras"@pt
+	Annotations: bim:Espécie "Localizações"@pt
+	Annotations: bim:Tema "Posição GEO"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-96"
+	Annotations: bim:ClasseIfc "[ IfcCoordinateOperation : IfcProjectedCRS : IfcMapConversion ]"
+	SubClassOf: bim:Posição.GEO
+
+
+Class: bim:Geo.Altitude
+	Annotations: bim:Info "Geo.Altitude"@pt
+	Annotations: bim:Definição "Especifica a Altitude do projeto."@pt
+	Annotations: bim:Definición "Especifica la altitud del proyecto."@es
+	Annotations: bim:Definition "Specifies the Altitude of the project."@en
+	Annotations: bim:Natureza "Fronteiras"@pt
+	Annotations: bim:Espécie "Localizações"@pt
+	Annotations: bim:Tema "Posição GEO"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-97"
+	Annotations: bim:ClasseIfc "[ IfcCoordinateOperation : IfcProjectedCRS : IfcMapConversion ]"
+	SubClassOf: bim:Posição.GEO
+
+
+Class: bim:Geo.Latitude
+	Annotations: bim:Info "Geo.Latitude"@pt
+	Annotations: bim:Definição "Especifica a Latitude do projeto."@pt
+	Annotations: bim:Definición "Especifica la latitud del proyecto."@es
+	Annotations: bim:Definition "Specifies the Latitude of the project."@en
+	Annotations: bim:Natureza "Fronteiras"@pt
+	Annotations: bim:Espécie "Localizações"@pt
+	Annotations: bim:Tema "Posição GEO"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-98"
+	Annotations: bim:ClasseIfc "[ IfcCoordinateOperation : IfcProjectedCRS : IfcMapConversion ]"
+	SubClassOf: bim:Posição.GEO
+
+
+Class: bim:Geo.Longitude
+	Annotations: bim:Info "Geo.Longitude"@pt
+	Annotations: bim:Definição "Especifica a Longitude do projeto."@pt
+	Annotations: bim:Definición "Especifica la duración del proyecto."@es
+	Annotations: bim:Definition "Specifies the project length."@en
+	Annotations: bim:Natureza "Fronteiras"@pt
+	Annotations: bim:Espécie "Localizações"@pt
+	Annotations: bim:Tema "Posição GEO"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-97"
+	Annotations: bim:ClasseIfc "[ IfcCoordinateOperation : IfcProjectedCRS : IfcMapConversion ]"
+	SubClassOf: bim:Posição.GEO
+
+
+Class: bim:Geo.Eixo.Este
+	Annotations: bim:Info "Geo.Eixo.Este"@pt
+	Annotations: bim:Definição "Especifica a coordenada geográfica em UTM sobre o eixo Leste (Corresponde à direção da Longitude E-W)."@pt
+	Annotations: bim:Definición "Especifica la coordenada geográfica en UTM sobre el eje Este (corresponde a la dirección de la longitud Este-O)."@es
+	Annotations: bim:Definition "Specifies the geographic coordinate in UTM over the East axis (Corresponds to the direction of Longitude E-W)."@en
+	Annotations: bim:Natureza "Fronteiras"@pt
+	Annotations: bim:Espécie "Localizações"@pt
+	Annotations: bim:Tema "Posição GEO"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-98"
+	Annotations: bim:ClasseIfc "[ IfcCoordinateOperation : IfcProjectedCRS : IfcMapConversion ]"
+	SubClassOf: bim:Posição.GEO
+
+
+Class: bim:Geo.Eixo.Norte
+	Annotations: bim:Info "Geo.Eixo.Norte"@pt
+	Annotations: bim:Definição "Especifica a coordenada geográfica em UTM sobre o eixo Norte (Corresponde à direção da Latitude N-S)."@pt
+	Annotations: bim:Definición "Especifica la coordenada geográfica en UTM sobre el eje norte (corresponde a la dirección de la latitud N-S)."@es
+	Annotations: bim:Definition "Specifies the geographic coordinate in UTM over the North axis (Corresponds to the direction of N-S Latitude)."@en
+	Annotations: bim:Natureza "Fronteiras"@pt
+	Annotations: bim:Espécie "Localizações"@pt
+	Annotations: bim:Tema "Posição GEO"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-97"
+	Annotations: bim:ClasseIfc "[ IfcCoordinateOperation : IfcProjectedCRS : IfcMapConversion ]"
+	SubClassOf: bim:Posição.GEO
+
+
+Class: bim:Geo.Orientação
+	Annotations: bim:Info "Geo.Orientação"@pt
+	Annotations: bim:Definição "Especifica a orientação do projeto em relação ao Norte."@pt
+	Annotations: bim:Definición "Especifica la orientación del proyecto respecto al Norte."@es
+	Annotations: bim:Definition "Specifies the orientation of the project relative to North."@en
+	Annotations: bim:Natureza "Fronteiras"@pt
+	Annotations: bim:Espécie "Localizações"@pt
+	Annotations: bim:Tema "Posição GEO"@pt
+	Annotations: bim:Disciplina "Interdisciplinar"@pt
+	Annotations: bim:Chave "Key-GER-98"
+	Annotations: bim:ClasseIfc "[ IfcCoordinateOperation : IfcProjectedCRS : IfcMapConversion ]"
+	SubClassOf: bim:Posição.GEO
+
+
 Class: bim:Urbanísticos
 	Annotations: bim:Info "Urbanísticos"@pt
 	SubClassOf: bim:Conceitos
@@ -1712,7 +1820,7 @@ Class: bim:Area.de.Planejamento
 	Annotations: bim:Espécie "Planejamento Urbano"@pt
 	Annotations: bim:Tema "Zonificações"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-96"
+	Annotations: bim:Chave "Key-GER-99"
 	Annotations: bim:CatRevit "[ OST_Areas ]"
 	Annotations: bim:ClasseIfc "[ IfcZone ]"
 	SubClassOf: bim:Zonificações
@@ -1727,7 +1835,7 @@ Class: bim:Região.Administrativa
 	Annotations: bim:Espécie "Planejamento Urbano"@pt
 	Annotations: bim:Tema "Zonificações"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-97"
+	Annotations: bim:Chave "Key-GER-100"
 	Annotations: bim:CatRevit "[ OST_Areas ]"
 	Annotations: bim:ClasseIfc "[ IfcZone ]"
 	SubClassOf: bim:Zonificações
@@ -1743,7 +1851,7 @@ Class: bim:Area.de.Interesse.Especial
 	Annotations: bim:Espécie "Planejamento Urbano"@pt
 	Annotations: bim:Tema "Zonificações"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-98"
+	Annotations: bim:Chave "Key-GER-101"
 	Annotations: bim:CatRevit "[ OST_Areas ]"
 	Annotations: bim:ClasseIfc "[ IfcZone ]"
 	SubClassOf: bim:Zonificações
@@ -1758,7 +1866,7 @@ Class: bim:Area.Restringida
 	Annotations: bim:Espécie "Planejamento Urbano"@pt
 	Annotations: bim:Tema "Zonificações"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-99"
+	Annotations: bim:Chave "Key-GER-102"
 	Annotations: bim:CatRevit "[ OST_Areas ]"
 	Annotations: bim:ClasseIfc "[ IfcZone ]"
 	SubClassOf: bim:Zonificações
@@ -1773,7 +1881,7 @@ Class: bim:Zona
 	Annotations: bim:Espécie "Planejamento Urbano"@pt
 	Annotations: bim:Tema "Zonificações"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-100"
+	Annotations: bim:Chave "Key-GER-103"
 	Annotations: bim:CatRevit "[ OST_Areas ]"
 	Annotations: bim:ClasseIfc "[ IfcZone ]"
 	SubClassOf: bim:Zonificações
@@ -1788,7 +1896,7 @@ Class: bim:Bairro
 	Annotations: bim:Espécie "Planejamento Urbano"@pt
 	Annotations: bim:Tema "Zonificações"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-101"
+	Annotations: bim:Chave "Key-GER-104"
 	Annotations: bim:CatRevit "[ OST_Areas ]"
 	Annotations: bim:ClasseIfc "[ IfcZone ]"
 	SubClassOf: bim:Zonificações
@@ -1803,7 +1911,7 @@ Class: bim:Zona.de.Uso
 	Annotations: bim:Espécie "Planejamento Urbano"@pt
 	Annotations: bim:Tema "Zonificações"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-102"
+	Annotations: bim:Chave "Key-GER-105"
 	Annotations: bim:CatRevit "[ OST_Areas ]"
 	Annotations: bim:ClasseIfc "[ IfcZone ]"
 	SubClassOf: bim:Zonificações
@@ -1818,7 +1926,7 @@ Class: bim:Macrozona
 	Annotations: bim:Espécie "Planejamento Urbano"@pt
 	Annotations: bim:Tema "Zonificações"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-103"
+	Annotations: bim:Chave "Key-GER-106"
 	Annotations: bim:CatRevit "[ OST_Areas ]"
 	Annotations: bim:ClasseIfc "[ IfcKerb ]"
 	SubClassOf: bim:Zonificações
@@ -1839,7 +1947,7 @@ Class: bim:Quadra
 	Annotations: bim:Espécie "Planejamento Urbano"@pt
 	Annotations: bim:Tema "Frações"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-104"
+	Annotations: bim:Chave "Key-GER-107"
 	Annotations: bim:CatRevit "[ OST_SiteProperty : OST_SitePropertyLineSegment : OST_Floors ]"
 	Annotations: bim:ClasseIfc "[ IfcSite : IfcVirtualElement : IfcKerb ]"
 	SubClassOf: bim:Frações
@@ -1854,7 +1962,7 @@ Class: bim:Gleba
 	Annotations: bim:Espécie "Planejamento Urbano"@pt
 	Annotations: bim:Tema "Frações"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-105"
+	Annotations: bim:Chave "Key-GER-108"
 	Annotations: bim:CatRevit "[ OST_SiteProperty : OST_SitePropertyLineSegment : OST_Floors ]"
 	Annotations: bim:ClasseIfc "[ IfcSite : IfcVirtualElement : IfcKerb ]"
 	SubClassOf: bim:Frações
@@ -1869,7 +1977,7 @@ Class: bim:Loteamento
 	Annotations: bim:Espécie "Planejamento Urbano"@pt
 	Annotations: bim:Tema "Frações"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-106"
+	Annotations: bim:Chave "Key-GER-109"
 	Annotations: bim:CatRevit "[ OST_SiteProperty : OST_SitePropertyLineSegment : OST_Floors ]"
 	Annotations: bim:ClasseIfc "[ IfcSite : IfcVirtualElement : IfcKerb ]"
 	SubClassOf: bim:Frações
@@ -1884,7 +1992,7 @@ Class: bim:Parcela
 	Annotations: bim:Espécie "Planejamento Urbano"@pt
 	Annotations: bim:Tema "Frações"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-107"
+	Annotations: bim:Chave "Key-GER-110"
 	Annotations: bim:CatRevit "[ OST_SiteProperty : OST_SitePropertyLineSegment : OST_Floors ]"
 	Annotations: bim:ClasseIfc "[ IfcSite : IfcVirtualElement : IfcKerb ]"
 	SubClassOf: bim:Frações
@@ -1899,7 +2007,7 @@ Class: bim:Lote
 	Annotations: bim:Espécie "Planejamento Urbano"@pt
 	Annotations: bim:Tema "Frações"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-108"
+	Annotations: bim:Chave "Key-GER-111"
 	Annotations: bim:CatRevit "[ OST_SiteProperty : OST_SitePropertyLineSegment : OST_Floors ]"
 	Annotations: bim:ClasseIfc "[ IfcSite : IfcVirtualElement : IfcKerb ]"
 	SubClassOf: bim:Frações
@@ -1929,7 +2037,7 @@ Class: bim:Prédio
 	Annotations: bim:Espécie "Prediais"@pt
 	Annotations: bim:Tema "Construídas"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-109"
+	Annotations: bim:Chave "Key-GER-112"
 	Annotations: bim:CatRevit "[ OST_Areas : OST_Mass ]"
 	Annotations: bim:ClasseIfc "[ IfcBuilding : IfcZone ]"
 	SubClassOf: bim:Construídas
@@ -1945,7 +2053,7 @@ Class: bim:Bloco.Edificado
 	Annotations: bim:Espécie "Prediais"@pt
 	Annotations: bim:Tema "Construídas"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-110"
+	Annotations: bim:Chave "Key-GER-113"
 	Annotations: bim:CatRevit "[ OST_Areas : OST_Mass ]"
 	Annotations: bim:ClasseIfc "[ IfcBuilding : IfcZone ]"
 	SubClassOf: bim:Construídas
@@ -1961,7 +2069,7 @@ Class: bim:Edifício
 	Annotations: bim:Espécie "Prediais"@pt
 	Annotations: bim:Tema "Construídas"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-111"
+	Annotations: bim:Chave "Key-GER-114"
 	Annotations: bim:CatRevit "[ OST_Areas : OST_Mass ]"
 	Annotations: bim:ClasseIfc "[ IfcBuilding : IfcZone ]"
 	SubClassOf: bim:Construídas
@@ -1977,7 +2085,7 @@ Class: bim:Casa
 	Annotations: bim:Espécie "Prediais"@pt
 	Annotations: bim:Tema "Construídas"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-112"
+	Annotations: bim:Chave "Key-GER-115"
 	Annotations: bim:CatRevit "[ OST_Areas : OST_Mass ]"
 	Annotations: bim:ClasseIfc "[ IfcBuilding : IfcZone ]"
 	SubClassOf: bim:Construídas
@@ -1993,7 +2101,7 @@ Class: bim:HIS
 	Annotations: bim:Espécie "Prediais"@pt
 	Annotations: bim:Tema "Construídas"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-113"
+	Annotations: bim:Chave "Key-GER-116"
 	Annotations: bim:CatRevit "[ OST_Areas : OST_Mass ]"
 	Annotations: bim:ClasseIfc "[ IfcBuilding : IfcZone ]"
 	SubClassOf: bim:Construídas
@@ -2009,7 +2117,7 @@ Class: bim:Galpão
 	Annotations: bim:Espécie "Prediais"@pt
 	Annotations: bim:Tema "Construídas"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-114"
+	Annotations: bim:Chave "Key-GER-117"
 	Annotations: bim:CatRevit "[ OST_Areas : OST_Mass ]"
 	Annotations: bim:ClasseIfc "[ IfcBuilding : IfcZone ]"
 	SubClassOf: bim:Construídas
@@ -2025,7 +2133,7 @@ Class: bim:Edícula
 	Annotations: bim:Espécie "Prediais"@pt
 	Annotations: bim:Tema "Construídas"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-115"
+	Annotations: bim:Chave "Key-GER-118"
 	Annotations: bim:CatRevit "[ OST_Areas : OST_Mass ]"
 	Annotations: bim:ClasseIfc "[ IfcBuilding : IfcZone ]"
 	SubClassOf: bim:Construídas
@@ -2051,7 +2159,7 @@ Class: bim:Unidade
 	Annotations: bim:Espécie "Funcionais"@pt
 	Annotations: bim:Tema "Organizativas"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-116"
+	Annotations: bim:Chave "Key-GER-119"
 	Annotations: bim:CatRevit "[ OST_Areas : OST_Rooms ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	SubClassOf: bim:Organizativas
@@ -2067,7 +2175,7 @@ Class: bim:Setor.Urbano
 	Annotations: bim:Espécie "Funcionais"@pt
 	Annotations: bim:Tema "Organizativas"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-117"
+	Annotations: bim:Chave "Key-GER-120"
 	Annotations: bim:CatRevit "[ OST_Areas : OST_Rooms ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	SubClassOf: bim:Organizativas
@@ -2083,7 +2191,7 @@ Class: bim:Divisão
 	Annotations: bim:Espécie "Funcionais"@pt
 	Annotations: bim:Tema "Organizativas"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-118"
+	Annotations: bim:Chave "Key-GER-121"
 	Annotations: bim:CatRevit "[ OST_Areas : OST_Rooms ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	SubClassOf: bim:Organizativas
@@ -2099,7 +2207,7 @@ Class: bim:Departamento
 	Annotations: bim:Espécie "Funcionais"@pt
 	Annotations: bim:Tema "Organizativas"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-119"
+	Annotations: bim:Chave "Key-GER-122"
 	Annotations: bim:CatRevit "[ OST_Areas : OST_Rooms ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	SubClassOf: bim:Organizativas
@@ -2120,7 +2228,7 @@ Class: bim:Ambiente
 	Annotations: bim:Espécie "Funcionais"@pt
 	Annotations: bim:Tema "Distribuição"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-120"
+	Annotations: bim:Chave "Key-GER-123"
 	Annotations: bim:CatRevit "[ OST_Areas : OST_Rooms ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	SubClassOf: bim:Distribuição
@@ -2136,7 +2244,7 @@ Class: bim:Apartamento
 	Annotations: bim:Espécie "Funcionais"@pt
 	Annotations: bim:Tema "Distribuição"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-121"
+	Annotations: bim:Chave "Key-GER-124"
 	Annotations: bim:CatRevit "[ OST_Areas : OST_Rooms ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	SubClassOf: bim:Distribuição
@@ -2152,7 +2260,7 @@ Class: bim:Núcleo.de.Circulação
 	Annotations: bim:Espécie "Funcionais"@pt
 	Annotations: bim:Tema "Distribuição"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-122"
+	Annotations: bim:Chave "Key-GER-125"
 	Annotations: bim:CatRevit "[ OST_Areas : OST_Rooms ]"
 	Annotations: bim:ClasseIfc "[ IfcSpace ]"
 	SubClassOf: bim:Distribuição
@@ -2183,7 +2291,7 @@ Class: bim:Hospital.Federal
 	Annotations: bim:Espécie "Serviços Públicos"@pt
 	Annotations: bim:Tema "Saúde"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-123"
+	Annotations: bim:Chave "Key-GER-126"
 	Annotations: bim:CatRevit "[ OST_Mass ]"
 	Annotations: bim:ClasseIfc "[ IfcBuilding ]"
 	SubClassOf: bim:Saúde
@@ -2198,7 +2306,7 @@ Class: bim:Hospital.Estadual
 	Annotations: bim:Espécie "Serviços Públicos"@pt
 	Annotations: bim:Tema "Saúde"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-124"
+	Annotations: bim:Chave "Key-GER-127"
 	Annotations: bim:CatRevit "[ OST_Mass ]"
 	Annotations: bim:ClasseIfc "[ IfcBuilding ]"
 	SubClassOf: bim:Saúde
@@ -2213,7 +2321,7 @@ Class: bim:Hospital.Municipal
 	Annotations: bim:Espécie "Serviços Públicos"@pt
 	Annotations: bim:Tema "Saúde"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-125"
+	Annotations: bim:Chave "Key-GER-128"
 	Annotations: bim:CatRevit "[ OST_Mass ]"
 	Annotations: bim:ClasseIfc "[ IfcBuilding ]"
 	SubClassOf: bim:Saúde
@@ -2228,7 +2336,7 @@ Class: bim:UBS
 	Annotations: bim:Espécie "Serviços Públicos"@pt
 	Annotations: bim:Tema "Saúde"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-126"
+	Annotations: bim:Chave "Key-GER-129"
 	Annotations: bim:CatRevit "[ OST_Mass ]"
 	Annotations: bim:ClasseIfc "[ IfcBuilding ]"
 	SubClassOf: bim:Saúde
@@ -2243,7 +2351,7 @@ Class: bim:UPA
 	Annotations: bim:Espécie "Serviços Públicos"@pt
 	Annotations: bim:Tema "Saúde"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-127"
+	Annotations: bim:Chave "Key-GER-130"
 	Annotations: bim:CatRevit "[ OST_Mass ]"
 	Annotations: bim:ClasseIfc "[ IfcBuilding ]"
 	SubClassOf: bim:Saúde
@@ -2263,7 +2371,7 @@ Class: bim:Universidade.Federal
 	Annotations: bim:Espécie "Serviços Públicos"@pt
 	Annotations: bim:Tema "Educacionais"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-128"
+	Annotations: bim:Chave "Key-GER-131"
 	Annotations: bim:CatRevit "[ OST_Mass ]"
 	Annotations: bim:ClasseIfc "[ IfcBuilding ]"
 	SubClassOf: bim:Educacionais
@@ -2278,7 +2386,7 @@ Class: bim:Universidade.Estadual
 	Annotations: bim:Espécie "Serviços Públicos"@pt
 	Annotations: bim:Tema "Educacionais"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-129"
+	Annotations: bim:Chave "Key-GER-132"
 	Annotations: bim:CatRevit "[ OST_Mass ]"
 	Annotations: bim:ClasseIfc "[ IfcBuilding ]"
 	SubClassOf: bim:Educacionais
@@ -2293,7 +2401,7 @@ Class: bim:Escola.Estadual
 	Annotations: bim:Espécie "Serviços Públicos"@pt
 	Annotations: bim:Tema "Educacionais"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-130"
+	Annotations: bim:Chave "Key-GER-133"
 	Annotations: bim:CatRevit "[ OST_Mass ]"
 	Annotations: bim:ClasseIfc "[ IfcBuilding ]"
 	SubClassOf: bim:Educacionais
@@ -2308,7 +2416,7 @@ Class: bim:Escola.Municipal
 	Annotations: bim:Espécie "Serviços Públicos"@pt
 	Annotations: bim:Tema "Educacionais"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-131"
+	Annotations: bim:Chave "Key-GER-134"
 	Annotations: bim:CatRevit "[ OST_Mass ]"
 	Annotations: bim:ClasseIfc "[ IfcBuilding ]"
 	SubClassOf: bim:Educacionais
@@ -2323,7 +2431,7 @@ Class: bim:Colégio.de.Aplicação
 	Annotations: bim:Espécie "Serviços Públicos"@pt
 	Annotations: bim:Tema "Educacionais"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-132"
+	Annotations: bim:Chave "Key-GER-135"
 	Annotations: bim:CatRevit "[ OST_Mass ]"
 	Annotations: bim:ClasseIfc "[ IfcBuilding ]"
 	SubClassOf: bim:Educacionais
@@ -2338,7 +2446,7 @@ Class: bim:Instituiçao.de.Ensino.Militar
 	Annotations: bim:Espécie "Serviços Públicos"@pt
 	Annotations: bim:Tema "Educacionais"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-133"
+	Annotations: bim:Chave "Key-GER-136"
 	Annotations: bim:CatRevit "[ OST_Mass ]"
 	Annotations: bim:ClasseIfc "[ IfcBuilding ]"
 	SubClassOf: bim:Educacionais
@@ -2358,7 +2466,7 @@ Class: bim:Estação.Meteorológica
 	Annotations: bim:Espécie "Serviços Públicos"@pt
 	Annotations: bim:Tema "INMET"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-134"
+	Annotations: bim:Chave "Key-GER-137"
 	Annotations: bim:CatRevit "[ OST_SpecialityEquipment ]"
 	Annotations: bim:ClasseIfc "[ IfcGeographicElement ]"
 	SubClassOf: bim:INMET
@@ -2373,7 +2481,7 @@ Class: bim:Estação.Meteorológica.Automática
 	Annotations: bim:Espécie "Serviços Públicos"@pt
 	Annotations: bim:Tema "INMET"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-135"
+	Annotations: bim:Chave "Key-GER-138"
 	Annotations: bim:CatRevit "[ OST_SpecialityEquipment ]"
 	Annotations: bim:ClasseIfc "[ IfcGeographicElement ]"
 	SubClassOf: bim:INMET
@@ -2388,7 +2496,7 @@ Class: bim:Estação.Meteorológica.Convencional
 	Annotations: bim:Espécie "Serviços Públicos"@pt
 	Annotations: bim:Tema "INMET"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-136"
+	Annotations: bim:Chave "Key-GER-139"
 	Annotations: bim:CatRevit "[ OST_SpecialityEquipment ]"
 	Annotations: bim:ClasseIfc "[ IfcGeographicElement ]"
 	SubClassOf: bim:INMET
@@ -2408,7 +2516,7 @@ Class: bim:Area.Densa
 	Annotations: bim:Espécie "Serviços Públicos"@pt
 	Annotations: bim:Tema "IBGE"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-137"
+	Annotations: bim:Chave "Key-GER-140"
 	SubClassOf: bim:IBGE
 
 
@@ -2421,7 +2529,7 @@ Class: bim:Area.Pouco.Densa
 	Annotations: bim:Espécie "Serviços Públicos"@pt
 	Annotations: bim:Tema "IBGE"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-138"
+	Annotations: bim:Chave "Key-GER-141"
 	SubClassOf: bim:IBGE
 
 
@@ -2434,7 +2542,7 @@ Class: bim:IDU
 	Annotations: bim:Espécie "Serviços Públicos"@pt
 	Annotations: bim:Tema "IBGE"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-139"
+	Annotations: bim:Chave "Key-GER-142"
 	SubClassOf: bim:IBGE
 
 
@@ -2447,7 +2555,7 @@ Class: bim:Taxa.Urbanização
 	Annotations: bim:Espécie "Serviços Públicos"@pt
 	Annotations: bim:Tema "IBGE"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-140"
+	Annotations: bim:Chave "Key-GER-143"
 	SubClassOf: bim:IBGE
 
 
@@ -2460,7 +2568,7 @@ Class: bim:Expansão.Urbana
 	Annotations: bim:Espécie "Serviços Públicos"@pt
 	Annotations: bim:Tema "IBGE"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-141"
+	Annotations: bim:Chave "Key-GER-144"
 	SubClassOf: bim:IBGE
 
 Class: bim:API
@@ -2491,7 +2599,7 @@ Class: bim:Macro.Auxiliar
 	Annotations: bim:Espécie "API Macros"@pt
 	Annotations: bim:Tema "API Método"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-142"
+	Annotations: bim:Chave "Key-GER-145"
 	SubClassOf: bim:API.Macro
 
 
@@ -2504,7 +2612,7 @@ Class: bim:Macro.Global
 	Annotations: bim:Espécie "API Macros"@pt
 	Annotations: bim:Tema "API Método"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-143"
+	Annotations: bim:Chave "Key-GER-146"
 	SubClassOf: bim:API.Macro
 
 
@@ -2517,7 +2625,7 @@ Class: bim:Macro.Local
 	Annotations: bim:Espécie "API Macros"@pt
 	Annotations: bim:Tema "API Método"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-144"
+	Annotations: bim:Chave "Key-GER-147"
 	SubClassOf: bim:API.Macro
 
 
@@ -2540,7 +2648,7 @@ Class: bim:Método.de.Filtragem
 	Annotations: bim:Espécie "API Macros"@pt
 	Annotations: bim:Tema "API Método"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-145"
+	Annotations: bim:Chave "Key-GER-148"
 	SubClassOf: bim:API.Método
 
 
@@ -2553,7 +2661,7 @@ Class: bim:Método.de.Seleção
 	Annotations: bim:Espécie "API Macros"@pt
 	Annotations: bim:Tema "API Método"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-146"
+	Annotations: bim:Chave "Key-GER-149"
 	SubClassOf: bim:API.Método
 
 
@@ -2566,7 +2674,7 @@ Class: bim:Método.de.Modelagem
 	Annotations: bim:Espécie "API Macros"@pt
 	Annotations: bim:Tema "API Método"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-147"
+	Annotations: bim:Chave "Key-GER-150"
 	SubClassOf: bim:API.Método
 
 
@@ -2579,7 +2687,7 @@ Class: bim:Método.de.Geometria
 	Annotations: bim:Espécie "API Macros"@pt
 	Annotations: bim:Tema "API Método"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-148"
+	Annotations: bim:Chave "Key-GER-151"
 	SubClassOf: bim:API.Método
 
 
@@ -2607,7 +2715,7 @@ Class: bim:Função.de.Código
 	Annotations: bim:Espécie "API Macros Visuais"@pt
 	Annotations: bim:Tema "API Método Visual"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-149"
+	Annotations: bim:Chave "Key-GER-152"
 	SubClassOf: bim:API.Método.Visual
 
 
@@ -2620,7 +2728,7 @@ Class: bim:Bloco.de.Código
 	Annotations: bim:Espécie "API Macros Visuais"@pt
 	Annotations: bim:Tema "API Método Visual"@pt
 	Annotations: bim:Disciplina "Interdisciplinar"@pt
-	Annotations: bim:Chave "Key-GER-150"
+	Annotations: bim:Chave "Key-GER-153"
 	SubClassOf: bim:API.Método.Visual
 
 
@@ -2738,7 +2846,7 @@ Class: bim:Sinapi.Cant
 Class: bim:Sinapi.Cobe
 	Annotations: bim:Info "Sinapi.Cobe"@pt
 	Annotations: bim:Definição "Coberturas"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Coberturas"@es
 	Annotations: bim:Definition "Roofs"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -2816,7 +2924,7 @@ Class: bim:Sinapi.Pavi
 Class: bim:Sinapi.Pint
 	Annotations: bim:Info "Sinapi.Pint"@pt
 	Annotations: bim:Definição "Pinturas"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Pinturas"@es
 	Annotations: bim:Definition "Paintings"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -2881,7 +2989,7 @@ Class: bim:Sinapi.Sert
 Class: bim:Sinapi.Inel
 	Annotations: bim:Info "Sinapi.Inel"@pt
 	Annotations: bim:Definição "Instalações elétricas"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Instalaciones eléctricas"@es
 	Annotations: bim:Definition "Electrical installations"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -2972,7 +3080,7 @@ Class: bim:Sinapi.Chor
 Class: bim:Sinapi.Drop
 	Annotations: bim:Info "Sinapi.Drop"@pt
 	Annotations: bim:Definição "Drenagem e contenção"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Drenaje y contención"@es
 	Annotations: bim:Definition "Drainage and containment"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -3037,7 +3145,7 @@ Class: bim:Sinapi.Seem
 Class: bim:Sinapi.Tran
 	Annotations: bim:Info "Sinapi.Tran"@pt
 	Annotations: bim:Definição "Transportes e cargas"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Transporte y carga"@es
 	Annotations: bim:Definition "Transport and cargo"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -3089,7 +3197,7 @@ Class: bim:Sinapi.Oaes
 Class: bim:Sinapi.Encargo.Complementar
 	Annotations: bim:Info "Sinapi.Encargo.Complementar"@pt
 	Annotations: bim:Definição "Encargo Complementar"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Asignación complementaria"@es
 	Annotations: bim:Definition "Supplementary Charge"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -3185,7 +3293,7 @@ Class: bim:Sinapi.Grupos
 Class: bim:Sinapi.Grupo.001
 	Annotations: bim:Info "Sinapi.Grupo.001"@pt
 	Annotations: bim:Definição "Rampas acessíveis"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Rampas accesibles"@es
 	Annotations: bim:Definition "Accessible ramps"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -3198,7 +3306,7 @@ Class: bim:Sinapi.Grupo.001
 Class: bim:Sinapi.Grupo.002
 	Annotations: bim:Info "Sinapi.Grupo.002"@pt
 	Annotations: bim:Definição "Alvenarias e vedações"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Albañilería y vallas"@es
 	Annotations: bim:Definition "Masonry and fences"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -3211,7 +3319,7 @@ Class: bim:Sinapi.Grupo.002
 Class: bim:Sinapi.Grupo.003
 	Annotations: bim:Info "Sinapi.Grupo.003"@pt
 	Annotations: bim:Definição "Alvenarias e vedações"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Albañilería y vallas"@es
 	Annotations: bim:Definition "Masonry and fences"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -3224,7 +3332,7 @@ Class: bim:Sinapi.Grupo.003
 Class: bim:Sinapi.Grupo.004
 	Annotations: bim:Info "Sinapi.Grupo.004"@pt
 	Annotations: bim:Definição "Alvenarias e vedações"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Albañilería y vallas"@es
 	Annotations: bim:Definition "Masonry and fences"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -3237,7 +3345,7 @@ Class: bim:Sinapi.Grupo.004
 Class: bim:Sinapi.Grupo.005
 	Annotations: bim:Info "Sinapi.Grupo.005"@pt
 	Annotations: bim:Definição "Alvenarias e vedações"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Albañilería y vallas"@es
 	Annotations: bim:Definition "Masonry and fences"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -3354,7 +3462,7 @@ Class: bim:Sinapi.Grupo.013
 Class: bim:Sinapi.Grupo.014
 	Annotations: bim:Info "Sinapi.Grupo.014"@pt
 	Annotations: bim:Definição "Solo e Terreno"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Suelo y suelo"@es
 	Annotations: bim:Definition "Soil and Terrain"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -3367,7 +3475,7 @@ Class: bim:Sinapi.Grupo.014
 Class: bim:Sinapi.Grupo.015
 	Annotations: bim:Info "Sinapi.Grupo.015"@pt
 	Annotations: bim:Definição "Solo e Terreno"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Suelo y suelo"@es
 	Annotations: bim:Definition "Soil and Terrain"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -3393,7 +3501,7 @@ Class: bim:Sinapi.Grupo.016
 Class: bim:Sinapi.Grupo.017
 	Annotations: bim:Info "Sinapi.Grupo.017"@pt
 	Annotations: bim:Definição "Sistemas prediais"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Sistemas de construcción"@es
 	Annotations: bim:Definition "Building systems"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -3406,7 +3514,7 @@ Class: bim:Sinapi.Grupo.017
 Class: bim:Sinapi.Grupo.018
 	Annotations: bim:Info "Sinapi.Grupo.018"@pt
 	Annotations: bim:Definição "Fachadas"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Fachadas"@es
 	Annotations: bim:Definition "Facades"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -3432,7 +3540,7 @@ Class: bim:Sinapi.Grupo.019
 Class: bim:Sinapi.Grupo.020
 	Annotations: bim:Info "Sinapi.Grupo.020"@pt
 	Annotations: bim:Definição "Reservatórios"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Embalses"@es
 	Annotations: bim:Definition "Reservoirs"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -3445,7 +3553,7 @@ Class: bim:Sinapi.Grupo.020
 Class: bim:Sinapi.Grupo.021
 	Annotations: bim:Info "Sinapi.Grupo.021"@pt
 	Annotations: bim:Definição "Drenagem e contenção"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Drenaje y contención"@es
 	Annotations: bim:Definition "Drainage and containment"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -3510,7 +3618,7 @@ Class: bim:Sinapi.Grupo.025
 Class: bim:Sinapi.Grupo.026
 	Annotations: bim:Info "Sinapi.Grupo.026"@pt
 	Annotations: bim:Definição "Protendidos"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "pretencioso"@es
 	Annotations: bim:Definition "Prestressed"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -3536,7 +3644,7 @@ Class: bim:Sinapi.Grupo.027
 Class: bim:Sinapi.Grupo.028
 	Annotations: bim:Info "Sinapi.Grupo.028"@pt
 	Annotations: bim:Definição "Custos"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Costes"@es
 	Annotations: bim:Definition "Costs"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -3549,7 +3657,7 @@ Class: bim:Sinapi.Grupo.028
 Class: bim:Sinapi.Grupo.029
 	Annotations: bim:Info "Sinapi.Grupo.029"@pt
 	Annotations: bim:Definição "Obras"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Obras"@es
 	Annotations: bim:Definition "Works"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -3562,7 +3670,7 @@ Class: bim:Sinapi.Grupo.029
 Class: bim:Sinapi.Grupo.030
 	Annotations: bim:Info "Sinapi.Grupo.030"@pt
 	Annotations: bim:Definição "Custos"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Costes"@es
 	Annotations: bim:Definition "Costs"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -3575,7 +3683,7 @@ Class: bim:Sinapi.Grupo.030
 Class: bim:Sinapi.Grupo.031
 	Annotations: bim:Info "Sinapi.Grupo.031"@pt
 	Annotations: bim:Definição "Proteção e Compate a Incêndio"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Protección contra incendios y compactación"@es
 	Annotations: bim:Definition "Fire Protection and Combat"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -3588,7 +3696,7 @@ Class: bim:Sinapi.Grupo.031
 Class: bim:Sinapi.Grupo.032
 	Annotations: bim:Info "Sinapi.Grupo.032"@pt
 	Annotations: bim:Definição "Obras de Arte Especial"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Obras de arte especiales"@es
 	Annotations: bim:Definition "Special Works of Art"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -3601,7 +3709,7 @@ Class: bim:Sinapi.Grupo.032
 Class: bim:Sinapi.Grupo.033
 	Annotations: bim:Info "Sinapi.Grupo.033"@pt
 	Annotations: bim:Definição "Solo e Terreno"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Suelo y suelo"@es
 	Annotations: bim:Definition "Soil and Terrain"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -3679,7 +3787,7 @@ Class: bim:Sinapi.Grupo.038
 Class: bim:Sinapi.Grupo.039
 	Annotations: bim:Info "Sinapi.Grupo.039"@pt
 	Annotations: bim:Definição "Sistemas prediais"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Sistemas de construcción"@es
 	Annotations: bim:Definition "Building systems"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -3692,7 +3800,7 @@ Class: bim:Sinapi.Grupo.039
 Class: bim:Sinapi.Grupo.040
 	Annotations: bim:Info "Sinapi.Grupo.040"@pt
 	Annotations: bim:Definição "Sistemas prediais"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Sistemas de construcción"@es
 	Annotations: bim:Definition "Building systems"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -3705,7 +3813,7 @@ Class: bim:Sinapi.Grupo.040
 Class: bim:Sinapi.Grupo.041
 	Annotations: bim:Info "Sinapi.Grupo.041"@pt
 	Annotations: bim:Definição "Esquadrias Vidros e Guardacorpos"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Marcos de ventanas y barandillas"@es
 	Annotations: bim:Definition "Frames, Glass and Guardrails"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -3718,7 +3826,7 @@ Class: bim:Sinapi.Grupo.041
 Class: bim:Sinapi.Grupo.042
 	Annotations: bim:Info "Sinapi.Grupo.042"@pt
 	Annotations: bim:Definição "Solo e Terreno"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Suelo y suelo"@es
 	Annotations: bim:Definition "Soil and Terrain"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -3731,7 +3839,7 @@ Class: bim:Sinapi.Grupo.042
 Class: bim:Sinapi.Grupo.043
 	Annotations: bim:Info "Sinapi.Grupo.043"@pt
 	Annotations: bim:Definição "Solo e Terreno"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Suelo y suelo"@es
 	Annotations: bim:Definition "Soil and Terrain"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -3744,7 +3852,7 @@ Class: bim:Sinapi.Grupo.043
 Class: bim:Sinapi.Grupo.044
 	Annotations: bim:Info "Sinapi.Grupo.044"@pt
 	Annotations: bim:Definição "Solo e Terreno"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Suelo y suelo"@es
 	Annotations: bim:Definition "Soil and Terrain"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -3757,7 +3865,7 @@ Class: bim:Sinapi.Grupo.044
 Class: bim:Sinapi.Grupo.045
 	Annotations: bim:Info "Sinapi.Grupo.045"@pt
 	Annotations: bim:Definição "Solo e Terreno"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Suelo y suelo"@es
 	Annotations: bim:Definition "Soil and Terrain"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -3770,7 +3878,7 @@ Class: bim:Sinapi.Grupo.045
 Class: bim:Sinapi.Grupo.046
 	Annotations: bim:Info "Sinapi.Grupo.046"@pt
 	Annotations: bim:Definição "Solo e Terreno"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Suelo y suelo"@es
 	Annotations: bim:Definition "Soil and Terrain"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -3783,7 +3891,7 @@ Class: bim:Sinapi.Grupo.046
 Class: bim:Sinapi.Grupo.047
 	Annotations: bim:Info "Sinapi.Grupo.047"@pt
 	Annotations: bim:Definição "Solo e Terreno"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Suelo y suelo"@es
 	Annotations: bim:Definition "Soil and Terrain"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -3796,7 +3904,7 @@ Class: bim:Sinapi.Grupo.047
 Class: bim:Sinapi.Grupo.048
 	Annotations: bim:Info "Sinapi.Grupo.048"@pt
 	Annotations: bim:Definição "Esquadrias Vidros e Guardacorpos"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Marcos de ventanas y barandillas"@es
 	Annotations: bim:Definition "Frames, Glass and Guardrails"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -3809,7 +3917,7 @@ Class: bim:Sinapi.Grupo.048
 Class: bim:Sinapi.Grupo.049
 	Annotations: bim:Info "Sinapi.Grupo.049"@pt
 	Annotations: bim:Definição "Esquadrias Vidros e Guardacorpos"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Marcos de ventanas y barandillas"@es
 	Annotations: bim:Definition "Frames, Glass and Guardrails"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -3965,7 +4073,7 @@ Class: bim:Sinapi.Grupo.060
 Class: bim:Sinapi.Grupo.061
 	Annotations: bim:Info "Sinapi.Grupo.061"@pt
 	Annotations: bim:Definição "Solo e Terreno"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Suelo y suelo"@es
 	Annotations: bim:Definition "Soil and Terrain"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -3991,7 +4099,7 @@ Class: bim:Sinapi.Grupo.062
 Class: bim:Sinapi.Grupo.063
 	Annotations: bim:Info "Sinapi.Grupo.063"@pt
 	Annotations: bim:Definição "Fachadas"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Fachadas"@es
 	Annotations: bim:Definition "Facades"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4004,7 +4112,7 @@ Class: bim:Sinapi.Grupo.063
 Class: bim:Sinapi.Grupo.064
 	Annotations: bim:Info "Sinapi.Grupo.064"@pt
 	Annotations: bim:Definição "Acabamentos"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Acabados"@es
 	Annotations: bim:Definition "Finishes"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4121,7 +4229,7 @@ Class: bim:Sinapi.Grupo.072
 Class: bim:Sinapi.Grupo.073
 	Annotations: bim:Info "Sinapi.Grupo.073"@pt
 	Annotations: bim:Definição "Acabamentos"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Acabados"@es
 	Annotations: bim:Definition "Finishes"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4147,7 +4255,7 @@ Class: bim:Sinapi.Grupo.074
 Class: bim:Sinapi.Grupo.075
 	Annotations: bim:Info "Sinapi.Grupo.075"@pt
 	Annotations: bim:Definição "Esquadrias Vidros e Guardacorpos"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Marcos de ventanas y barandillas"@es
 	Annotations: bim:Definition "Frames, Glass and Guardrails"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4173,7 +4281,7 @@ Class: bim:Sinapi.Grupo.076
 Class: bim:Sinapi.Grupo.077
 	Annotations: bim:Info "Sinapi.Grupo.077"@pt
 	Annotations: bim:Definição "Sistemas de Iluminação"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Sistemas de iluminación"@es
 	Annotations: bim:Definition "Lighting Systems"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4186,7 +4294,7 @@ Class: bim:Sinapi.Grupo.077
 Class: bim:Sinapi.Grupo.078
 	Annotations: bim:Info "Sinapi.Grupo.078"@pt
 	Annotations: bim:Definição "Impermeabilização"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Impermeabilización"@es
 	Annotations: bim:Definition "Waterproofing"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4251,7 +4359,7 @@ Class: bim:Sinapi.Grupo.082
 Class: bim:Sinapi.Grupo.083
 	Annotations: bim:Info "Sinapi.Grupo.083"@pt
 	Annotations: bim:Definição "Sistemas prediais"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Sistemas de construcción"@es
 	Annotations: bim:Definition "Building systems"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4264,7 +4372,7 @@ Class: bim:Sinapi.Grupo.083
 Class: bim:Sinapi.Grupo.084
 	Annotations: bim:Info "Sinapi.Grupo.084"@pt
 	Annotations: bim:Definição "Sistemas prediais"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Sistemas de construcción"@es
 	Annotations: bim:Definition "Building systems"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4277,7 +4385,7 @@ Class: bim:Sinapi.Grupo.084
 Class: bim:Sinapi.Grupo.085
 	Annotations: bim:Info "Sinapi.Grupo.085"@pt
 	Annotations: bim:Definição "Sistemas prediais"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Sistemas de construcción"@es
 	Annotations: bim:Definition "Building systems"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4290,7 +4398,7 @@ Class: bim:Sinapi.Grupo.085
 Class: bim:Sinapi.Grupo.086
 	Annotations: bim:Info "Sinapi.Grupo.086"@pt
 	Annotations: bim:Definição "Sistemas prediais"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Sistemas de construcción"@es
 	Annotations: bim:Definition "Building systems"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4316,7 +4424,7 @@ Class: bim:Sinapi.Grupo.087
 Class: bim:Sinapi.Grupo.088
 	Annotations: bim:Info "Sinapi.Grupo.088"@pt
 	Annotations: bim:Definição "Sistemas prediais"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Sistemas de construcción"@es
 	Annotations: bim:Definition "Building systems"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4329,7 +4437,7 @@ Class: bim:Sinapi.Grupo.088
 Class: bim:Sinapi.Grupo.089
 	Annotations: bim:Info "Sinapi.Grupo.089"@pt
 	Annotations: bim:Definição "Sistemas prediais"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Sistemas de construcción"@es
 	Annotations: bim:Definition "Building systems"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4342,7 +4450,7 @@ Class: bim:Sinapi.Grupo.089
 Class: bim:Sinapi.Grupo.090
 	Annotations: bim:Info "Sinapi.Grupo.090"@pt
 	Annotations: bim:Definição "Sistemas prediais"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Sistemas de construcción"@es
 	Annotations: bim:Definition "Building systems"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4355,7 +4463,7 @@ Class: bim:Sinapi.Grupo.090
 Class: bim:Sinapi.Grupo.091
 	Annotations: bim:Info "Sinapi.Grupo.091"@pt
 	Annotations: bim:Definição "Alvenarias e vedações"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Albañilería y vallas"@es
 	Annotations: bim:Definition "Masonry and fences"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4368,7 +4476,7 @@ Class: bim:Sinapi.Grupo.091
 Class: bim:Sinapi.Grupo.092
 	Annotations: bim:Info "Sinapi.Grupo.092"@pt
 	Annotations: bim:Definição "Sistemas prediais"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Sistemas de construcción"@es
 	Annotations: bim:Definition "Building systems"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4381,7 +4489,7 @@ Class: bim:Sinapi.Grupo.092
 Class: bim:Sinapi.Grupo.093
 	Annotations: bim:Info "Sinapi.Grupo.093"@pt
 	Annotations: bim:Definição "Sistemas prediais"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Sistemas de construcción"@es
 	Annotations: bim:Definition "Building systems"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4420,7 +4528,7 @@ Class: bim:Sinapi.Grupo.095
 Class: bim:Sinapi.Grupo.096
 	Annotations: bim:Info "Sinapi.Grupo.096"@pt
 	Annotations: bim:Definição "Sistemas prediais"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Sistemas de construcción"@es
 	Annotations: bim:Definition "Building systems"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4433,7 +4541,7 @@ Class: bim:Sinapi.Grupo.096
 Class: bim:Sinapi.Grupo.097
 	Annotations: bim:Info "Sinapi.Grupo.097"@pt
 	Annotations: bim:Definição "Obras"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Obras"@es
 	Annotations: bim:Definition "Works"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4459,7 +4567,7 @@ Class: bim:Sinapi.Grupo.098
 Class: bim:Sinapi.Grupo.099
 	Annotations: bim:Info "Sinapi.Grupo.099"@pt
 	Annotations: bim:Definição "Composições"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Composiciones"@es
 	Annotations: bim:Definition "Compositions"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4472,7 +4580,7 @@ Class: bim:Sinapi.Grupo.099
 Class: bim:Sinapi.Grupo.100
 	Annotations: bim:Info "Sinapi.Grupo.100"@pt
 	Annotations: bim:Definição "Ligação com a Rede"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Conexión de red"@es
 	Annotations: bim:Definition "Connection to the Network"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4498,7 +4606,7 @@ Class: bim:Sinapi.Grupo.101
 Class: bim:Sinapi.Grupo.102
 	Annotations: bim:Info "Sinapi.Grupo.102"@pt
 	Annotations: bim:Definição "Custos"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Costes"@es
 	Annotations: bim:Definition "Costs"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4511,7 +4619,7 @@ Class: bim:Sinapi.Grupo.102
 Class: bim:Sinapi.Grupo.103
 	Annotations: bim:Info "Sinapi.Grupo.103"@pt
 	Annotations: bim:Definição "Obras"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Obras"@es
 	Annotations: bim:Definition "Works"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4524,7 +4632,7 @@ Class: bim:Sinapi.Grupo.103
 Class: bim:Sinapi.Grupo.104
 	Annotations: bim:Info "Sinapi.Grupo.104"@pt
 	Annotations: bim:Definição "Equipamentos e Mobiliários"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Equipamiento y mobiliario"@es
 	Annotations: bim:Definition "Equipment and Furniture"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4537,7 +4645,7 @@ Class: bim:Sinapi.Grupo.104
 Class: bim:Sinapi.Grupo.105
 	Annotations: bim:Info "Sinapi.Grupo.105"@pt
 	Annotations: bim:Definição "Sistemas de Iluminação"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Sistemas de iluminación"@es
 	Annotations: bim:Definition "Lighting Systems"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4576,7 +4684,7 @@ Class: bim:Sinapi.Grupo.107
 Class: bim:Sinapi.Grupo.108
 	Annotations: bim:Info "Sinapi.Grupo.108"@pt
 	Annotations: bim:Definição "Obras"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Obras"@es
 	Annotations: bim:Definition "Works"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4589,7 +4697,7 @@ Class: bim:Sinapi.Grupo.108
 Class: bim:Sinapi.Grupo.109
 	Annotations: bim:Info "Sinapi.Grupo.109"@pt
 	Annotations: bim:Definição "Equipamentos e Mobiliários"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Equipamiento y mobiliario"@es
 	Annotations: bim:Definition "Equipment and Furniture"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4602,7 +4710,7 @@ Class: bim:Sinapi.Grupo.109
 Class: bim:Sinapi.Grupo.110
 	Annotations: bim:Info "Sinapi.Grupo.110"@pt
 	Annotations: bim:Definição "Acabamentos"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Acabados"@es
 	Annotations: bim:Definition "Finishes"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4615,7 +4723,7 @@ Class: bim:Sinapi.Grupo.110
 Class: bim:Sinapi.Grupo.111
 	Annotations: bim:Info "Sinapi.Grupo.111"@pt
 	Annotations: bim:Definição "Gruas e cremalheiras"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Grúas y estantes"@es
 	Annotations: bim:Definition "Cranes and racks"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4693,7 +4801,7 @@ Class: bim:Sinapi.Grupo.116
 Class: bim:Sinapi.Grupo.117
 	Annotations: bim:Info "Sinapi.Grupo.117"@pt
 	Annotations: bim:Definição "Alvenarias e vedações"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Albañilería y vallas"@es
 	Annotations: bim:Definition "Masonry and fences"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4771,7 +4879,7 @@ Class: bim:Sinapi.Grupo.122
 Class: bim:Sinapi.Grupo.123
 	Annotations: bim:Info "Sinapi.Grupo.123"@pt
 	Annotations: bim:Definição "Alvenarias e vedações"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Albañilería y vallas"@es
 	Annotations: bim:Definition "Masonry and fences"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4784,7 +4892,7 @@ Class: bim:Sinapi.Grupo.123
 Class: bim:Sinapi.Grupo.124
 	Annotations: bim:Info "Sinapi.Grupo.124"@pt
 	Annotations: bim:Definição "Fachadas"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Fachadas"@es
 	Annotations: bim:Definition "Facades"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4797,7 +4905,7 @@ Class: bim:Sinapi.Grupo.124
 Class: bim:Sinapi.Grupo.125
 	Annotations: bim:Info "Sinapi.Grupo.125"@pt
 	Annotations: bim:Definição "Obras"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Obras"@es
 	Annotations: bim:Definition "Works"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4810,7 +4918,7 @@ Class: bim:Sinapi.Grupo.125
 Class: bim:Sinapi.Grupo.126
 	Annotations: bim:Info "Sinapi.Grupo.126"@pt
 	Annotations: bim:Definição "Serviço Especial"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Servicio especial"@es
 	Annotations: bim:Definition "Special Service"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4823,7 +4931,7 @@ Class: bim:Sinapi.Grupo.126
 Class: bim:Sinapi.Grupo.127
 	Annotations: bim:Info "Sinapi.Grupo.127"@pt
 	Annotations: bim:Definição "Pinturas"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Pinturas"@es
 	Annotations: bim:Definition "Paintings"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4836,7 +4944,7 @@ Class: bim:Sinapi.Grupo.127
 Class: bim:Sinapi.Grupo.128
 	Annotations: bim:Info "Sinapi.Grupo.128"@pt
 	Annotations: bim:Definição "Pinturas"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Pinturas"@es
 	Annotations: bim:Definition "Paintings"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4849,7 +4957,7 @@ Class: bim:Sinapi.Grupo.128
 Class: bim:Sinapi.Grupo.129
 	Annotations: bim:Info "Sinapi.Grupo.129"@pt
 	Annotations: bim:Definição "Pinturas"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Pinturas"@es
 	Annotations: bim:Definition "Paintings"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4862,7 +4970,7 @@ Class: bim:Sinapi.Grupo.129
 Class: bim:Sinapi.Grupo.130
 	Annotations: bim:Info "Sinapi.Grupo.130"@pt
 	Annotations: bim:Definição "Pinturas"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Pinturas"@es
 	Annotations: bim:Definition "Paintings"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4875,7 +4983,7 @@ Class: bim:Sinapi.Grupo.130
 Class: bim:Sinapi.Grupo.131
 	Annotations: bim:Info "Sinapi.Grupo.131"@pt
 	Annotations: bim:Definição "Pinturas"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Pinturas"@es
 	Annotations: bim:Definition "Paintings"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4927,7 +5035,7 @@ Class: bim:Sinapi.Grupo.134
 Class: bim:Sinapi.Grupo.135
 	Annotations: bim:Info "Sinapi.Grupo.135"@pt
 	Annotations: bim:Definição "Obras"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Obras"@es
 	Annotations: bim:Definition "Works"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4940,7 +5048,7 @@ Class: bim:Sinapi.Grupo.135
 Class: bim:Sinapi.Grupo.136
 	Annotations: bim:Info "Sinapi.Grupo.136"@pt
 	Annotations: bim:Definição "Obras"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Obras"@es
 	Annotations: bim:Definition "Works"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4953,7 +5061,7 @@ Class: bim:Sinapi.Grupo.136
 Class: bim:Sinapi.Grupo.137
 	Annotations: bim:Info "Sinapi.Grupo.137"@pt
 	Annotations: bim:Definição "Equipamentos e Mobiliários"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Equipamiento y mobiliario"@es
 	Annotations: bim:Definition "Equipment and Furniture"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -4966,7 +5074,7 @@ Class: bim:Sinapi.Grupo.137
 Class: bim:Sinapi.Grupo.138
 	Annotations: bim:Info "Sinapi.Grupo.138"@pt
 	Annotations: bim:Definição "Sistemas prediais"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Sistemas de construcción"@es
 	Annotations: bim:Definition "Building systems"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -5018,7 +5126,7 @@ Class: bim:Sinapi.Grupo.141
 Class: bim:Sinapi.Grupo.142
 	Annotations: bim:Info "Sinapi.Grupo.142"@pt
 	Annotations: bim:Definição "Sistemas Predias de Elétrica"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Sistemas eléctricos de edificios"@es
 	Annotations: bim:Definition "Building Electrical Systems"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -5031,7 +5139,7 @@ Class: bim:Sinapi.Grupo.142
 Class: bim:Sinapi.Grupo.143
 	Annotations: bim:Info "Sinapi.Grupo.143"@pt
 	Annotations: bim:Definição "Sistemas Telecom"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Sistemas de telecomunicaciones"@es
 	Annotations: bim:Definition "Telecom Systems"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -5070,7 +5178,7 @@ Class: bim:Sinapi.Grupo.145
 Class: bim:Sinapi.Grupo.146
 	Annotations: bim:Info "Sinapi.Grupo.146"@pt
 	Annotations: bim:Definição "Reservatórios"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Embalses"@es
 	Annotations: bim:Definition "Reservoirs"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -5083,7 +5191,7 @@ Class: bim:Sinapi.Grupo.146
 Class: bim:Sinapi.Grupo.147
 	Annotations: bim:Info "Sinapi.Grupo.147"@pt
 	Annotations: bim:Definição "Fachadas"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Fachadas"@es
 	Annotations: bim:Definition "Facades"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -5096,7 +5204,7 @@ Class: bim:Sinapi.Grupo.147
 Class: bim:Sinapi.Grupo.148
 	Annotations: bim:Info "Sinapi.Grupo.148"@pt
 	Annotations: bim:Definição "Acabamentos"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Acabados"@es
 	Annotations: bim:Definition "Finishes"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -5109,7 +5217,7 @@ Class: bim:Sinapi.Grupo.148
 Class: bim:Sinapi.Grupo.149
 	Annotations: bim:Info "Sinapi.Grupo.149"@pt
 	Annotations: bim:Definição "Sistemas de sinalização"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Sistemas de señalización"@es
 	Annotations: bim:Definition "Signaling systems"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -5122,7 +5230,7 @@ Class: bim:Sinapi.Grupo.149
 Class: bim:Sinapi.Grupo.150
 	Annotations: bim:Info "Sinapi.Grupo.150"@pt
 	Annotations: bim:Definição "Sistemas de sinalização"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Sistemas de señalización"@es
 	Annotations: bim:Definition "Signaling systems"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -5135,7 +5243,7 @@ Class: bim:Sinapi.Grupo.150
 Class: bim:Sinapi.Grupo.151
 	Annotations: bim:Info "Sinapi.Grupo.151"@pt
 	Annotations: bim:Definição "Sistema de Proteção"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Sistema de protección"@es
 	Annotations: bim:Definition "Protection System"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -5148,7 +5256,7 @@ Class: bim:Sinapi.Grupo.151
 Class: bim:Sinapi.Grupo.152
 	Annotations: bim:Info "Sinapi.Grupo.152"@pt
 	Annotations: bim:Definição "Sistemas Hospitalares"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Sistemas hospitalarios"@es
 	Annotations: bim:Definition "Hospital Systems"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -5187,7 +5295,7 @@ Class: bim:Sinapi.Grupo.154
 Class: bim:Sinapi.Grupo.155
 	Annotations: bim:Info "Sinapi.Grupo.155"@pt
 	Annotations: bim:Definição "Obras"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Obras"@es
 	Annotations: bim:Definition "Works"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -5200,7 +5308,7 @@ Class: bim:Sinapi.Grupo.155
 Class: bim:Sinapi.Grupo.156
 	Annotations: bim:Info "Sinapi.Grupo.156"@pt
 	Annotations: bim:Definição "Coberturas"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Coberturas"@es
 	Annotations: bim:Definition "Roofs"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -5213,7 +5321,7 @@ Class: bim:Sinapi.Grupo.156
 Class: bim:Sinapi.Grupo.157
 	Annotations: bim:Info "Sinapi.Grupo.157"@pt
 	Annotations: bim:Definição "Sistema Predial de Elétrica"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Sistema de Construcción Eléctrica"@es
 	Annotations: bim:Definition "Building Electrical System"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -5226,7 +5334,7 @@ Class: bim:Sinapi.Grupo.157
 Class: bim:Sinapi.Grupo.158
 	Annotations: bim:Info "Sinapi.Grupo.158"@pt
 	Annotations: bim:Definição "Transportes e cargas"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Transporte y carga"@es
 	Annotations: bim:Definition "Transport and cargo"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -5239,7 +5347,7 @@ Class: bim:Sinapi.Grupo.158
 Class: bim:Sinapi.Grupo.159
 	Annotations: bim:Info "Sinapi.Grupo.159"@pt
 	Annotations: bim:Definição "Transportes e cargas"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Transporte y carga"@es
 	Annotations: bim:Definition "Transport and cargo"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -5252,7 +5360,7 @@ Class: bim:Sinapi.Grupo.159
 Class: bim:Sinapi.Grupo.160
 	Annotations: bim:Info "Sinapi.Grupo.160"@pt
 	Annotations: bim:Definição "Transportes e cargas"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Transporte y carga"@es
 	Annotations: bim:Definition "Transport and cargo"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -5265,7 +5373,7 @@ Class: bim:Sinapi.Grupo.160
 Class: bim:Sinapi.Grupo.161
 	Annotations: bim:Info "Sinapi.Grupo.161"@pt
 	Annotations: bim:Definição "Transportes e cargas"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Transporte y carga"@es
 	Annotations: bim:Definition "Transport and cargo"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -5278,7 +5386,7 @@ Class: bim:Sinapi.Grupo.161
 Class: bim:Sinapi.Grupo.162
 	Annotations: bim:Info "Sinapi.Grupo.162"@pt
 	Annotations: bim:Definição "Acabamentos"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Acabados"@es
 	Annotations: bim:Definition "Finishes"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -5317,7 +5425,7 @@ Class: bim:Sinapi.Grupo.164
 Class: bim:Sinapi.Grupo.165
 	Annotations: bim:Info "Sinapi.Grupo.165"@pt
 	Annotations: bim:Definição "Serviço especializado"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Servicio especializado"@es
 	Annotations: bim:Definition "Expert service"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -5343,7 +5451,7 @@ Class: bim:Sinapi.Grupo.166
 Class: bim:Sinapi.Grupo.167
 	Annotations: bim:Info "Sinapi.Grupo.167"@pt
 	Annotations: bim:Definição "Alvenarias e vedações"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Albañilería y vallas"@es
 	Annotations: bim:Definition "Masonry and fences"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -5356,7 +5464,7 @@ Class: bim:Sinapi.Grupo.167
 Class: bim:Sinapi.Grupo.168
 	Annotations: bim:Info "Sinapi.Grupo.168"@pt
 	Annotations: bim:Definição "Esquadrias Vidros e Guardacorpos"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Marcos de ventanas y barandillas"@es
 	Annotations: bim:Definition "Frames, Glass and Guardrails"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -5369,7 +5477,7 @@ Class: bim:Sinapi.Grupo.168
 Class: bim:Sinapi.Grupo.169
 	Annotations: bim:Info "Sinapi.Grupo.169"@pt
 	Annotations: bim:Definição "Sistemas prediais"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Sistemas de construcción"@es
 	Annotations: bim:Definition "Building systems"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -5382,7 +5490,7 @@ Class: bim:Sinapi.Grupo.169
 Class: bim:Sinapi.Grupo.170
 	Annotations: bim:Info "Sinapi.Grupo.170"@pt
 	Annotations: bim:Definição "Saneamento"@pt
-	Annotations: bim:Definición "-2146826237"@es
+	Annotations: bim:Definición "Saneamiento"@es
 	Annotations: bim:Definition "Sanitation"@en
 	Annotations: bim:Natureza "Sinapi"@pt
 	Annotations: bim:Espécie "Sinapi.Dados"@pt
@@ -5394,6 +5502,25 @@ Class: bim:Sinapi.Grupo.170
 #################################################################
 #     Indivíduos em Sintaxe Manchester                           
 #################################################################
+
+Individual: bim:G_Erro.01
+	Types: bim:Erro
+	Facts: bim:descrição "A classe Erro é utilizada para incorporar um erro não tipificado na ontologia. O prefixo G_ indica que é um indivíduo de domínio Geral."
+
+Individual: bim:G_Rio.Sirgas
+	Types: bim:Geo.CRS
+	Facts: bim:descrição "Rio de Janeiro = EPSG:31983 - SIRGAS 2000 / UTM zone 23S"
+	Facts: bim:descrição "Sistema (CRS) oficial adotado pelo Instituto Pereira Passos - IPP, Prefeitura do Rio e IBGE. Coordinate Reference System (CRS) ou Sistema de Referência de Coordenadas (SRC)."
+
+Individual: bim:G_Rio.WGS84
+	Types: bim:Geo.CRS
+	Facts: bim:descrição "Rio de Janeiro = EPSG:4674 - WGS 84 (Coordenadas geográficas globais; padrão de GPS e GeoJSON)."
+	Facts: bim:descrição "Coordinate Reference System (CRS) ou Sistema de Referência de Coordenadas (SRC)"
+
+Individual: bim:G_Rio.UTM
+	Types: bim:Geo.CRS
+	Facts: bim:descrição "Rio de Janeiro = EPSG:4326 - WGS 84 / Pseudo-Mercator (Usado em Google Maps, OpenStreetMap e mapas web)."
+	Facts: bim:descrição "Coordinate Reference System (CRS) ou Sistema de Referência de Coordenadas (SRC)"
 
 Individual: bim:Sinapi.Macroclasses
 	Types: bim:Sinapi
@@ -216600,5 +216727,5 @@ DataProperty: bim:zona.pública
 
 #################################################################
 ##  Fim da Ontologia Sinapi
-##  Criada em 02/12/2026 14:38:30
+##  Criada em 03/12/2026 11:19:16
 #################################################################
