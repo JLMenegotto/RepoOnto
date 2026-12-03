@@ -26,7 +26,7 @@
 	  bim:Info "Norma-Referência-02: -"@pt ;
 	  bim:Info "Norma-Referência-03: -"@pt ;
 	  bim:Info "Observações: Dados de perfis metálicos"@pt ;
-	  bim:Info "DataHora: 02/12/2026 18:59:32"@pt ;
+	  bim:Info "DataHora: 03/12/2026 11:19:52"@pt ;
 	  bim:Info "Advertência: -"@pt ;
 	  bim:Info "Aviso: -"@es ;
 	  bim:Info "Alert: -"@en ;
@@ -63751,5 +63751,5 @@ bim:zona.pública   rdf:type  owl:DatatypeProperty ;
 
 #################################################################
 ##  Fim da Ontologia Metalica
-##  Criada em 02/12/2026 18:59:35
+##  Criada em 03/12/2026 11:20:03
 #################################################################
