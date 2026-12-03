@@ -26,7 +26,7 @@
 	  bim:Info "Norma-Referência-02: -"@pt ;
 	  bim:Info "Norma-Referência-03: -"@pt ;
 	  bim:Info "Observações: Conceitos de elementos de codificação interna do Centro de Tecnologia"@pt ;
-	  bim:Info "DataHora: 02/12/2026 19:01:02"@pt ;
+	  bim:Info "DataHora: 03/12/2026 11:23:57"@pt ;
 	  bim:Info "Advertência: -"@pt ;
 	  bim:Info "Aviso: -"@pt ;
 	  bim:Info "Alert: -"@pt ;
@@ -97353,5 +97353,5 @@ bim:zona.pública   rdf:type  owl:DatatypeProperty ;
 
 #################################################################
 ##  Fim da Ontologia CT_Codigos
-##  Criada em 02/12/2026 19:01:07
+##  Criada em 03/12/2026 11:24:10
 #################################################################
