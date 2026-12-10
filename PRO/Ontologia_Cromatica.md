@@ -2,18 +2,19 @@
 type: Cromatica
 título: Arquivo de consulta do tema Cromatica
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 03/12/2026 11:26:13
+data: 10/12/2026 15:32:54
 ---
 ```yaml
 
 Ontologia:
   Informação:
+          DataHora: "10/12/2026 15:28:41"
+          Projeto-Cidade: "Rio de Janeiro"
+          Projeto-Endereço: "Athos da Silveira Ramos 149"
+          Projeto-Prédio: "Centro de Tecnologia"
+          Projeto-Tipo: "Universidade"
+          Projeto-Organização: "Escola Politécnica da UFRJ"
           Autor: "Prof. José Luis Menegotto - DEG/POLI/UFRJ"
-          Organização: "Escola Politécnica da UFRJ"
-          DataHora: "03/12/2026 11:20:58"
-          Explicação: "Formalizar conceitos de elementos cromáticos"
-          Explicación: "Formalizar conceptos de elementos cromáticos"
-          Explanation: "Formalize concepts of chromatic elements"
 
   Classes:
     - Classe: Erro
