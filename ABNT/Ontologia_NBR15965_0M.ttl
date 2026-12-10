@@ -16,7 +16,7 @@
 	  bim:Info "RaizProp: BIMProp"@pt ;
 	  bim:Info "RaizData: BIMData"@pt ;
 	  bim:Info "URI: https://github.com/JLMenegotto/RepoOnto#"@pt ;
-	  bim:Info "DataHora: 09/12/2026 16:45:56"@pt ;
+	  bim:Info "DataHora: 10/12/2026 6:06:00"@pt ;
 	  bim:Info "Prédio: CT"@pt ;
 	  bim:Info "Cidade: Rio de Janeiro"@pt ;
 	  bim:Info "Endereço: Athos da Silveira Ramos 149, D101"@pt ;
@@ -60,7 +60,7 @@
 	  bim:Info "Norma-Explicação: Formalizar a Norma brasileira NBR15965 no domínio do Sistema de classificação ABNT da construção."@pt ;
 	  bim:Info "Norma-Explicación: Formalizar el NBR15965 Normalizado Brasileño en el ámbito del Sistema de Clasificación ABNT para la construcción."@es ;
 	  bim:Info "Norm-Explanation: Formalize the Brazilian Standard NBR15965 in the field of the ABNT Classification System for construction."@en ;
-	  bim:Info "Norma-DataHora: 09/12/2026 16:45:57"@pt .
+	  bim:Info "Norma-DataHora: 10/12/2026 6:06:02"@pt .
 
 rdf:PlainLiteral        rdf:type  rdfs:Datatype .
 rdfs:Literal            rdf:type  rdfs:Datatype .
@@ -57994,5 +57994,5 @@ bim:zona.pública   rdf:type  owl:DatatypeProperty ;
 
 #################################################################
 ##  Fim da Ontologia NBR15965_0M
-##  Criada em 09/12/2026 16:46:18
+##  Criada em 10/12/2026 6:06:21
 #################################################################
