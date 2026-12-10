@@ -2,18 +2,19 @@
 type: Materiais
 título: Arquivo de consulta do tema Materiais
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 03/12/2026 11:26:44
+data: 10/12/2026 15:34:07
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          Autor: "Prof. José Luis Menegotto DEG/POLI/UFRJ"
-          Organização: "Escola Politécnica da UFRJ"
-          DataHora: "03/12/2026 11:22:02"
-          Explicação: "Formalizar conceitos de materialidade."
-          Explicación: "Formalizar los conceptos de materialidad."
-          Explanation: "Formalize concepts of materiality."
+          DataHora: "10/12/2026 15:29:41"
+          Projeto-Cidade: "Rio de Janeiro"
+          Projeto-Endereço: "Athos da Silveira Ramos 149"
+          Projeto-Prédio: "Centro de Tecnologia"
+          Projeto-Tipo: "Universidade"
+          Projeto-Organização: "Escola Politécnica da UFRJ"
+          Autor: "Prof. José Luis Menegotto - DEG/POLI/UFRJ"
 
   Classes:
     - Classe: Erro
