@@ -2,13 +2,13 @@
 type: SomaSUS_5I
 título: Arquivo de consulta do tema SomaSUS_5I
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 12/12/2026 7:07:48
+data: 12/12/2026 7:58:05
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "12/12/2026 7:03:11"
+          DataHora: "12/12/2026 7:51:23"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
