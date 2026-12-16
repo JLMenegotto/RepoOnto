@@ -2,13 +2,13 @@
 type: RDC_50
 título: Arquivo de consulta do tema RDC_50
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 16/12/2026 8:44:36
+data: 16/12/2026 11:37:27
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "16/12/2026 8:37:56"
+          DataHora: "16/12/2026 11:30:07"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
