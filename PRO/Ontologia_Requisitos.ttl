@@ -16,7 +16,7 @@
 	  bim:Info "RaizProp: BIMProp"@pt ;
 	  bim:Info "RaizData: BIMData"@pt ;
 	  bim:Info "URI: https://github.com/JLMenegotto/RepoOnto#"@pt ;
-	  bim:Info "DataHora: 16/12/2026 8:36:43"@pt ;
+	  bim:Info "DataHora: 16/12/2026 11:29:08"@pt ;
 	  bim:Projeto "Projeto-Cidade: Rio de Janeiro"@pt ;
 	  bim:Projeto "Projeto-Endereço: Athos da Silveira Ramos 149"@pt ;
 	  bim:Projeto "Projeto-Prédio: Centro de Tecnologia"@pt ;
@@ -48,9 +48,10 @@
 	  bim:Fonte "Fonte-NBR-05: NBR 12188. Gases medicinais. Centrais, redes, pontos de uso."@pt ;
 	  bim:Fonte "Fonte-Bombeiros-01: Segurança contra incêndio. Varia por estado, consultar regulamento local."@pt ;
 	  bim:Fonte "Fonte-ANAC: https://www.anac.gov.br/"@pt ;
+	  bim:Fonte "Fonte-ObrasGov: https://www.gov.br/obrasgov/pt-br/assuntos/bim-obras-publicas/anexo-nacional-bim"@pt ;
 	  bim:Ontologia "Ontologia-Tema: Requisitos_do_Projeto"@pt ;
 	  bim:Ontologia "Ontologia-Autor: Prof. José Luis Menegotto - DEG/POLI/UFRJ"@pt ;
-	  bim:Ontologia "Ontologia-DataHora: 16/12/2026 8:36:44"@pt ;
+	  bim:Ontologia "Ontologia-DataHora: 16/12/2026 11:29:08"@pt ;
 	  bim:Ontologia "Ontologia-Advertência: Conceitos de elementos de Requisitos do Projeto."@pt ;
 	  bim:Ontologia "Ontologia-Aviso: Conceptos del elemento de Requisitos del Proyecto."@es ;
 	  bim:Ontologia "Ontologia-Alert: Project Requirements element concepts."@en ;
@@ -92646,5 +92647,5 @@ bim:zona.pública   rdf:type  owl:DatatypeProperty ;
 
 #################################################################
 ##  Fim da Ontologia Requisitos
-##  Criada em 16/12/2026 8:37:03
+##  Criada em 16/12/2026 11:29:24
 #################################################################
