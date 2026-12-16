@@ -2,13 +2,13 @@
 type: Ambientes
 título: Arquivo de consulta do tema Ambientes
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 16/12/2026 11:36:35
+data: 16/12/2026 14:49:15
 ---
 ```yaml
 
 Ontologia:
   Informação:
-          DataHora: "16/12/2026 11:15:21"
+          DataHora: "16/12/2026 14:39:30"
           Projeto-Cidade: "Rio de Janeiro"
           Projeto-Endereço: "Athos da Silveira Ramos 149"
           Projeto-Prédio: "Centro de Tecnologia"
