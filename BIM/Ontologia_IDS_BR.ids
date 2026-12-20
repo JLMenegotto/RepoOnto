@@ -1947,7 +1947,6 @@
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>RefElevation</simpleValue></name>
-					<value><simpleValue>5.50</simpleValue></value>
 				</attribute>
 			</requirements>
 		</specification>
@@ -1968,7 +1967,6 @@
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>RefElevation</simpleValue></name>
-					<value><simpleValue>5.50</simpleValue></value>
 				</attribute>
 			</requirements>
 		</specification>
@@ -1989,7 +1987,6 @@
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>RefElevation</simpleValue></name>
-					<value><simpleValue>5.50</simpleValue></value>
 				</attribute>
 			</requirements>
 		</specification>
@@ -2010,7 +2007,6 @@
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>RefElevation</simpleValue></name>
-					<value><simpleValue>5.50</simpleValue></value>
 				</attribute>
 			</requirements>
 		</specification>
@@ -2031,7 +2027,6 @@
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>RefElevation</simpleValue></name>
-					<value><simpleValue>5.50</simpleValue></value>
 				</attribute>
 			</requirements>
 		</specification>
@@ -2052,7 +2047,6 @@
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>RefElevation</simpleValue></name>
-					<value><simpleValue>5.50</simpleValue></value>
 				</attribute>
 			</requirements>
 		</specification>
@@ -2073,7 +2067,6 @@
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>RefElevation</simpleValue></name>
-					<value><simpleValue>5.50</simpleValue></value>
 				</attribute>
 			</requirements>
 		</specification>
@@ -2094,7 +2087,6 @@
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>RefElevation</simpleValue></name>
-					<value><simpleValue>5.50</simpleValue></value>
 				</attribute>
 			</requirements>
 		</specification>
@@ -2109,19 +2101,15 @@
 			<requirements>
 				<attribute  cardinality="required">
 					<name><simpleValue>OrthogonalHeight</simpleValue></name>
-					<value><simpleValue>5.30</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Scale</simpleValue></name>
-					<value><simpleValue>1.0</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Northings</simpleValue></name>
-					<value><simpleValue>30.0</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Eastings</simpleValue></name>
-					<value><simpleValue>50.0</simpleValue></value>
 				</attribute>
 			</requirements>
 		</specification>
@@ -2136,19 +2124,15 @@
 			<requirements>
 				<attribute  cardinality="required">
 					<name><simpleValue>OrthogonalHeight</simpleValue></name>
-					<value><simpleValue>5.30</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Scale</simpleValue></name>
-					<value><simpleValue>1.0</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Northings</simpleValue></name>
-					<value><simpleValue>30.0</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Eastings</simpleValue></name>
-					<value><simpleValue>50.0</simpleValue></value>
 				</attribute>
 			</requirements>
 		</specification>
@@ -2163,19 +2147,15 @@
 			<requirements>
 				<attribute  cardinality="required">
 					<name><simpleValue>OrthogonalHeight</simpleValue></name>
-					<value><simpleValue>5.30</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Scale</simpleValue></name>
-					<value><simpleValue>1.0</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Northings</simpleValue></name>
-					<value><simpleValue>30.0</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Eastings</simpleValue></name>
-					<value><simpleValue>50.0</simpleValue></value>
 				</attribute>
 			</requirements>
 		</specification>
@@ -2190,19 +2170,15 @@
 			<requirements>
 				<attribute  cardinality="required">
 					<name><simpleValue>OrthogonalHeight</simpleValue></name>
-					<value><simpleValue>5.30</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Scale</simpleValue></name>
-					<value><simpleValue>1.0</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Northings</simpleValue></name>
-					<value><simpleValue>30.0</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Eastings</simpleValue></name>
-					<value><simpleValue>50.0</simpleValue></value>
 				</attribute>
 			</requirements>
 		</specification>
@@ -2217,19 +2193,15 @@
 			<requirements>
 				<attribute  cardinality="required">
 					<name><simpleValue>OrthogonalHeight</simpleValue></name>
-					<value><simpleValue>5.30</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Scale</simpleValue></name>
-					<value><simpleValue>1.0</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Northings</simpleValue></name>
-					<value><simpleValue>30.0</simpleValue></value>
 				</attribute>
 				<attribute  cardinality="required">
 					<name><simpleValue>Eastings</simpleValue></name>
-					<value><simpleValue>50.0</simpleValue></value>
 				</attribute>
 			</requirements>
 		</specification>
