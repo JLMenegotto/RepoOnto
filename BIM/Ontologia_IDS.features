@@ -5,7 +5,7 @@
 # Em Desenvolvimento                                                                           
 # --------------------------------------------------------------------------------------------- 
 
-# --------------------------------------------------------
+# ---------------------------------------------------------------------------------------------
 Funcionalidade: Verificar objeto AMBIENTE representado por entidade IFC IFCSPACE no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCSPACE no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Amb_01 pertencente à classe ontológica Requisito.Ambiente
@@ -23,7 +23,7 @@ Funcionalidade: Verificar objeto AMBIENTE representado por entidade IFC IFCSPACE
         E o valor preenchido éstá expresso como IFCAREAMEASURE
         E deve ser maior a 9.0
 
-# --------------------------------------------------------
+# ---------------------------------------------------------------------------------------------
 Funcionalidade: Verificar objeto AMBIENTE representado por entidade IFC IFCSPACE no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCSPACE no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Amb_02 pertencente à classe ontológica Requisito.Ambiente
@@ -41,7 +41,7 @@ Funcionalidade: Verificar objeto AMBIENTE representado por entidade IFC IFCSPACE
         E o valor preenchido éstá expresso como IFCAREAMEASURE
         E deve ser maior a 35
 
-# --------------------------------------------------------
+# ---------------------------------------------------------------------------------------------
 Funcionalidade: Verificar objeto AMBIENTE representado por entidade IFC IFCSPACE no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCSPACE no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Amb_03 pertencente à classe ontológica Requisito.Ambiente
@@ -59,7 +59,7 @@ Funcionalidade: Verificar objeto AMBIENTE representado por entidade IFC IFCSPACE
         E o valor preenchido éstá expresso como IFCAREAMEASURE
         E deve ser maior que 3.4
 
-# --------------------------------------------------------
+# ---------------------------------------------------------------------------------------------
 Funcionalidade: Verificar objeto AMBIENTE representado por entidade IFC IFCSPACE no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCSPACE no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Amb_04 pertencente à classe ontológica Requisito.Ambiente
@@ -77,7 +77,7 @@ Funcionalidade: Verificar objeto AMBIENTE representado por entidade IFC IFCSPACE
         E o valor preenchido éstá expresso como IFCAREAMEASURE
         E deve ser igual que 8.5
 
-# --------------------------------------------------------
+# ---------------------------------------------------------------------------------------------
 Funcionalidade: Verificar objeto MATERIAL representado por entidade IFC IFCMATERIAL no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCMATERIAL no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Mat_01 pertencente à classe ontológica Requisito.Material
@@ -91,7 +91,7 @@ Funcionalidade: Verificar objeto MATERIAL representado por entidade IFC IFCMATER
         Dado que esta entidade IFCMATERIAL tem um material Vidro
         Entao é material REQUERIDO E APTO
 
-# --------------------------------------------------------
+# ---------------------------------------------------------------------------------------------
 Funcionalidade: Verificar objeto MATERIAL representado por entidade IFC IFCMATERIAL no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCMATERIAL no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Mat_02 pertencente à classe ontológica Requisito.Material
@@ -105,7 +105,7 @@ Funcionalidade: Verificar objeto MATERIAL representado por entidade IFC IFCMATER
         Dado que esta entidade IFCMATERIAL tem um material Cerâmica
         Entao é material REQUERIDO E APTO
 
-# --------------------------------------------------------
+# ---------------------------------------------------------------------------------------------
 Funcionalidade: Verificar objeto MATERIAL representado por entidade IFC IFCMATERIAL no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCMATERIAL no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Mat_03 pertencente à classe ontológica Requisito.Material
@@ -119,7 +119,7 @@ Funcionalidade: Verificar objeto MATERIAL representado por entidade IFC IFCMATER
         Dado que esta entidade IFCMATERIAL tem um material Cimento CPI
         Entao é material REQUERIDO E APTO
 
-# --------------------------------------------------------
+# ---------------------------------------------------------------------------------------------
 Funcionalidade: Verificar objeto MATERIAL representado por entidade IFC IFCMATERIAL no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCMATERIAL no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Mat_04 pertencente à classe ontológica Requisito.Material
@@ -133,7 +133,7 @@ Funcionalidade: Verificar objeto MATERIAL representado por entidade IFC IFCMATER
         Dado que esta entidade IFCMATERIAL tem um material Madeira
         Entao é material REQUERIDO E APTO
 
-# --------------------------------------------------------
+# ---------------------------------------------------------------------------------------------
 Funcionalidade: Verificar objeto MATERIAL representado por entidade IFC IFCMATERIAL no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCMATERIAL no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Mat_05 pertencente à classe ontológica Requisito.Material
@@ -147,7 +147,7 @@ Funcionalidade: Verificar objeto MATERIAL representado por entidade IFC IFCMATER
         Dado que esta entidade IFCMATERIAL tem um material Tijolo ceâmico
         Entao é material REQUERIDO E APTO
 
-# --------------------------------------------------------
+# ---------------------------------------------------------------------------------------------
 Funcionalidade: Verificar objeto PAREDE INTERNA representado por entidade IFC IFCWALL no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCWALL no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Par_01 pertencente à classe ontológica Requisito.Parede
@@ -169,7 +169,7 @@ Funcionalidade: Verificar objeto PAREDE INTERNA representado por entidade IFC IF
         Dado que esta entidade IFCWALL tem um material Tijolo cerâmico
         Entao é material REQUERIDO E APTO
 
-# --------------------------------------------------------
+# ---------------------------------------------------------------------------------------------
 Funcionalidade: Verificar objeto PAREDE INTERNA representado por entidade IFC IFCWALL no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCWALL no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Par_02 pertencente à classe ontológica Requisito.Parede
@@ -191,7 +191,7 @@ Funcionalidade: Verificar objeto PAREDE INTERNA representado por entidade IFC IF
         Dado que esta entidade IFCWALL tem um material Tijolo cerâmico
         Entao é material REQUERIDO E APTO
 
-# --------------------------------------------------------
+# ---------------------------------------------------------------------------------------------
 Funcionalidade: Verificar objeto PAREDE INTERNA representado por entidade IFC IFCWALL no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCWALL no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Par_03 pertencente à classe ontológica Requisito.Parede
@@ -213,7 +213,7 @@ Funcionalidade: Verificar objeto PAREDE INTERNA representado por entidade IFC IF
         Dado que esta entidade IFCWALL tem um material Tijolo cerâmico
         Entao é material REQUERIDO E APTO
 
-# --------------------------------------------------------
+# ---------------------------------------------------------------------------------------------
 Funcionalidade: Verificar objeto PAREDE INTERNA representado por entidade IFC IFCWALL no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCWALL no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Par_04 pertencente à classe ontológica Requisito.Parede
@@ -235,7 +235,7 @@ Funcionalidade: Verificar objeto PAREDE INTERNA representado por entidade IFC IF
         Dado que esta entidade IFCWALL tem um material Tijolo cerâmico
         Entao é material REQUERIDO E APTO
 
-# --------------------------------------------------------
+# ---------------------------------------------------------------------------------------------
 Funcionalidade: Verificar objeto TTRF DE PAREDE representado por entidade IFC IFCWALL no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCWALL no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Inc_01 pertencente à classe ontológica Requisito.Incêndio
@@ -253,7 +253,7 @@ Funcionalidade: Verificar objeto TTRF DE PAREDE representado por entidade IFC IF
         E o valor preenchido éstá expresso como IFCLABEL
         E deve ser [30 min | 60 min | 90 min | 120 min ]
 
-# --------------------------------------------------------
+# ---------------------------------------------------------------------------------------------
 Funcionalidade: Verificar objeto PORTAS representado por entidade IFC IFCDOOR no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCDOOR no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Por_01 pertencente à classe ontológica Requisito.Porta
@@ -275,7 +275,7 @@ Funcionalidade: Verificar objeto PORTAS representado por entidade IFC IFCDOOR no
         Dado que esta entidade IFCDOOR tem um material Alumínio
         Entao é material REQUERIDO E APTO
 
-# --------------------------------------------------------
+# ---------------------------------------------------------------------------------------------
 Funcionalidade: Verificar objeto PORTAS representado por entidade IFC IFCDOOR no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCDOOR no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Por_02 pertencente à classe ontológica Requisito.Porta
@@ -297,7 +297,7 @@ Funcionalidade: Verificar objeto PORTAS representado por entidade IFC IFCDOOR no
         Dado que esta entidade IFCDOOR tem um material Alumínio
         Entao é material REQUERIDO E APTO
 
-# --------------------------------------------------------
+# ---------------------------------------------------------------------------------------------
 Funcionalidade: Verificar objeto PORTAS representado por entidade IFC IFCDOOR no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCDOOR no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Por_03 pertencente à classe ontológica Requisito.Porta
@@ -319,7 +319,7 @@ Funcionalidade: Verificar objeto PORTAS representado por entidade IFC IFCDOOR no
         Dado que esta entidade IFCDOOR tem um material Alumínio
         Entao é material REQUERIDO E APTO
 
-# --------------------------------------------------------
+# ---------------------------------------------------------------------------------------------
 Funcionalidade: Verificar objeto PORTAS representado por entidade IFC IFCDOOR no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCDOOR no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Por_04 pertencente à classe ontológica Requisito.Porta
@@ -341,7 +341,7 @@ Funcionalidade: Verificar objeto PORTAS representado por entidade IFC IFCDOOR no
         Dado que esta entidade IFCDOOR tem um material Alumínio
         Entao é material REQUERIDO E APTO
 
-# --------------------------------------------------------
+# ---------------------------------------------------------------------------------------------
 Funcionalidade: Verificar objeto PORTAS representado por entidade IFC IFCDOOR no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCDOOR no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Por_05 pertencente à classe ontológica Requisito.Porta
@@ -363,7 +363,7 @@ Funcionalidade: Verificar objeto PORTAS representado por entidade IFC IFCDOOR no
         Dado que esta entidade IFCDOOR tem um material Alumínio
         Entao é material REQUERIDO E APTO
 
-# --------------------------------------------------------
+# ---------------------------------------------------------------------------------------------
 Funcionalidade: Verificar objeto PORTAS ACÚSTICAS representado por entidade IFC IFCDOOR no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCDOOR no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Por_06 pertencente à classe ontológica Requisito.Porta
@@ -385,7 +385,7 @@ Funcionalidade: Verificar objeto PORTAS ACÚSTICAS representado por entidade IFC
         Dado que esta entidade IFCDOOR tem um material Alumínio
         Entao é material REQUERIDO E APTO
 
-# --------------------------------------------------------
+# ---------------------------------------------------------------------------------------------
 Funcionalidade: Verificar objeto PORTAS representado por entidade IFC IFCDOOR no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCDOOR no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Por_07 pertencente à classe ontológica Requisito.Porta
@@ -407,7 +407,7 @@ Funcionalidade: Verificar objeto PORTAS representado por entidade IFC IFCDOOR no
         Dado que esta entidade IFCDOOR tem um material Alumínio
         Entao é material REQUERIDO E APTO
 
-# --------------------------------------------------------
+# ---------------------------------------------------------------------------------------------
 Funcionalidade: Verificar objeto JANELAS representado por entidade IFC IFCWINDOW no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCWINDOW no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Jan_01 pertencente à classe ontológica Requisito.Janela
@@ -427,7 +427,7 @@ Funcionalidade: Verificar objeto JANELAS representado por entidade IFC IFCWINDOW
         Dado que esta entidade IFCWINDOW tem um material Alumínio
         Entao é material REQUERIDO E APTO
 
-# --------------------------------------------------------
+# ---------------------------------------------------------------------------------------------
 Funcionalidade: Verificar objeto ALVENARIAS ESTRUTURAIS representado por entidade IFC IFCWALL no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCWALL no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Predial_01 pertencente à classe ontológica Requisito.Construtivo
@@ -445,7 +445,7 @@ Funcionalidade: Verificar objeto ALVENARIAS ESTRUTURAIS representado por entidad
         E o valor preenchido éstá expresso como IFCBOOLEAN
         E deve ser True
 
-# --------------------------------------------------------
+# ---------------------------------------------------------------------------------------------
 Funcionalidade: Verificar objeto SÃO PROIBIDAS RAMPAS ACESSÍVEIS COM INCLINAÇÃO SUPERIOR A 8,33% - ABNT NBR 9050. representado por entidade IFC IFCRAMPFLIGHT no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCRAMPFLIGHT no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Uso_Proibido_01 pertencente à classe ontológica Evitar.Uso
@@ -458,7 +458,7 @@ Funcionalidade: Verificar objeto SÃO PROIBIDAS RAMPAS ACESSÍVEIS COM INCLINAÇ
         E o valor preenchido éstá expresso como IFCPLANEANGLEMEASURE
         E deve ser menor ou igual a 8.33%
 
-# --------------------------------------------------------
+# ---------------------------------------------------------------------------------------------
 Funcionalidade: Verificar objeto NÃO USAR AMIANTO OU ASBESTO POIS SÃO MATERIAIS PROIBIDOS representado por entidade IFC IFCWALL no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCWALL no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Mat_Proibido_01 pertencente à classe ontológica Evitar.Material
@@ -467,7 +467,7 @@ Funcionalidade: Verificar objeto NÃO USAR AMIANTO OU ASBESTO POIS SÃO MATERIAI
         Dado que esta entidade IFCWALL tem um material Regex .*(Amianto?|Asbesto?|amianto?|asbesto?)
         Entao é material PROIBIDO
 
-# --------------------------------------------------------
+# ---------------------------------------------------------------------------------------------
 Funcionalidade: Verificar objeto NÃO USAR AMIANTO OU ASBESTO POIS SÃO MATERIAIS PROIBIDOS representado por entidade IFC IFCROOF no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCROOF no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Mat_Proibido_02 pertencente à classe ontológica Evitar.Material
@@ -476,7 +476,7 @@ Funcionalidade: Verificar objeto NÃO USAR AMIANTO OU ASBESTO POIS SÃO MATERIAI
         Dado que esta entidade IFCROOF tem um material Regex .*(Amianto?|Asbesto?|amianto?|asbesto?)
         Entao é material PROIBIDO
 
-# --------------------------------------------------------
+# ---------------------------------------------------------------------------------------------
 Funcionalidade: Verificar objeto NÃO USAR TIJOLOS OU BLOCOS DE VIDRO EM PAREDE CORTA-FOGO - ABNT NBR 14432. representado por entidade IFC IFCWALL no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCWALL no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Mat_Proibido_03 pertencente à classe ontológica Evitar.Material
@@ -493,7 +493,7 @@ Funcionalidade: Verificar objeto NÃO USAR TIJOLOS OU BLOCOS DE VIDRO EM PAREDE 
         Dado que esta entidade IFCWALL tem um material Regex .*(TIJOLOS?|BLOCOS?).*VIDRO.*
         Entao é material PROIBIDO
 
-# --------------------------------------------------------
+# ---------------------------------------------------------------------------------------------
 Funcionalidade: Verificar objeto NÃO USAR TINTAS A BASE DE CHUMBO DEVIDO À ALTA TOXICIDADE - ABNT NBR 11702. representado por entidade IFC IFCCOVERING no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCCOVERING no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Mat_Proibido_04 pertencente à classe ontológica Evitar.Material
@@ -502,7 +502,7 @@ Funcionalidade: Verificar objeto NÃO USAR TINTAS A BASE DE CHUMBO DEVIDO À ALT
         Dado que esta entidade IFCCOVERING tem um material Regex .*(CHUMBO|Pb).*
         Entao é material PROIBIDO
 
-# --------------------------------------------------------
+# ---------------------------------------------------------------------------------------------
 Funcionalidade: Verificar objeto NÃO USAR PVC COMUM PARA ÁGUA QUENTE. EXIGE CPVC, PPR, PEX OU COBRE - ABNT NBR 5626. representado por entidade IFC IFCPIPESEGMENT no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCPIPESEGMENT no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Mat_Proibido_05 pertencente à classe ontológica Evitar.Material
@@ -515,7 +515,7 @@ Funcionalidade: Verificar objeto NÃO USAR PVC COMUM PARA ÁGUA QUENTE. EXIGE CP
         E o valor preenchido éstá expresso como IFCIDENTIFIER
         E não deve ser Regex .*(^|[^A-Za-z])PVC([^A-Za-z]|$).*
 
-# --------------------------------------------------------
+# ---------------------------------------------------------------------------------------------
 Funcionalidade: Verificar objeto NÃO USAR PVC COMUM PARA ÁGUA QUENTE. EXIGE CPVC, PPR, PEX OU COBRE - ABNT NBR 5626. representado por entidade IFC IFCPIPEFITTING no esquema IFC4X3_ADD2
   Contexto: podem existir entidades IFCPIPEFITTING no modelo IFC4X3_ADD2
     Cenarios: Verificar requisitos do indivíduo Req_Mat_Proibido_06 pertencente à classe ontológica Evitar.Material
@@ -529,5 +529,5 @@ Funcionalidade: Verificar objeto NÃO USAR PVC COMUM PARA ÁGUA QUENTE. EXIGE CP
         E não deve ser Regex .*(^|[^A-Za-z])PVC([^A-Za-z]|$).*
 # ---------------------------------------------------------------------------------------------
 # Fim do arquivo GHERKIN                                                                       
-# Data de criação: 02/01/2027 09:41:22                                                                      
+# Data de criação: 02/01/2027 09:50:28                                                                      
 # ---------------------------------------------------------------------------------------------
