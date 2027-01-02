@@ -18,9 +18,9 @@ Funcionalidade: Verificar objeto AMBIENTE representado por entidade IFC IFCSPACE
       Cenario: verifica preenchimento e o valor da propriedade NetFloorArea
         Dado que esta entidade IFCSPACE tem um conjunto de propriedades PSET_SPACECOMMON com a propriedade NetFloorArea
         E que o atributo Name de esta entidade IFCSPACE é Regex Quarto.*
-        Quando o sistema Verificaa ÁREA a propriedade usada é NetFloorArea de esta entidade IFCSPACE
+        Quando o sistema Verifica a ÁREA a propriedade usada é NetFloorArea de esta entidade IFCSPACE
         Entao a propriedade NetFloorArea deve estar preenchida
-        E o valor preenchido éstá expresso como IFCAREAMEASURE
+        E o valor preenchido está expresso como IFCAREAMEASURE
         E deve ser maior a 9.0
 
 # ---------------------------------------------------------------------------------------------
@@ -36,9 +36,9 @@ Funcionalidade: Verificar objeto AMBIENTE representado por entidade IFC IFCSPACE
       Cenario: verifica preenchimento e o valor da propriedade NetFloorArea
         Dado que esta entidade IFCSPACE tem um conjunto de propriedades PSET_SPACECOMMON com a propriedade NetFloorArea
         E que o atributo Name de esta entidade IFCSPACE é Regex Sala.*
-        Quando o sistema Verificaa ÁREA a propriedade usada é NetFloorArea de esta entidade IFCSPACE
+        Quando o sistema Verifica a ÁREA a propriedade usada é NetFloorArea de esta entidade IFCSPACE
         Entao a propriedade NetFloorArea deve estar preenchida
-        E o valor preenchido éstá expresso como IFCAREAMEASURE
+        E o valor preenchido está expresso como IFCAREAMEASURE
         E deve ser maior a 35
 
 # ---------------------------------------------------------------------------------------------
@@ -54,9 +54,9 @@ Funcionalidade: Verificar objeto AMBIENTE representado por entidade IFC IFCSPACE
       Cenario: verifica preenchimento e o valor da propriedade NetFloorArea
         Dado que esta entidade IFCSPACE tem um conjunto de propriedades PSET_SPACECOMMON com a propriedade NetFloorArea
         E que o atributo Name de esta entidade IFCSPACE é Banheiro
-        Quando o sistema Verificaa ÁREA a propriedade usada é NetFloorArea de esta entidade IFCSPACE
+        Quando o sistema Verifica a ÁREA a propriedade usada é NetFloorArea de esta entidade IFCSPACE
         Entao a propriedade NetFloorArea deve estar preenchida
-        E o valor preenchido éstá expresso como IFCAREAMEASURE
+        E o valor preenchido está expresso como IFCAREAMEASURE
         E deve ser maior que 3.4
 
 # ---------------------------------------------------------------------------------------------
@@ -72,9 +72,9 @@ Funcionalidade: Verificar objeto AMBIENTE representado por entidade IFC IFCSPACE
       Cenario: verifica preenchimento e o valor da propriedade NetFloorArea
         Dado que esta entidade IFCSPACE tem um conjunto de propriedades PSET_SPACECOMMON com a propriedade NetFloorArea
         E que o atributo Name de esta entidade IFCSPACE é Cozinha
-        Quando o sistema Verificaa ÁREA a propriedade usada é NetFloorArea de esta entidade IFCSPACE
+        Quando o sistema Verifica a ÁREA a propriedade usada é NetFloorArea de esta entidade IFCSPACE
         Entao a propriedade NetFloorArea deve estar preenchida
-        E o valor preenchido éstá expresso como IFCAREAMEASURE
+        E o valor preenchido está expresso como IFCAREAMEASURE
         E deve ser igual que 8.5
 
 # ---------------------------------------------------------------------------------------------
@@ -160,9 +160,9 @@ Funcionalidade: Verificar objeto PAREDE INTERNA representado por entidade IFC IF
       Cenario: verifica preenchimento e o valor da propriedade Reference
         Dado que esta entidade IFCWALL tem um conjunto de propriedades PSET_WALLCOMMON com a propriedade Reference
         E que o atributo Name de esta entidade IFCWALL é Parede 10cm
-        Quando o sistema Verificaa ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCWALL
+        Quando o sistema Verifica a ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCWALL
         Entao a propriedade Reference deve estar preenchida
-        E o valor preenchido éstá expresso como IFCIDENTIFIER
+        E o valor preenchido está expresso como IFCIDENTIFIER
         E deve ser CT_PAR_10
 
       Cenario: verificar material Tijolo cerâmico
@@ -182,9 +182,9 @@ Funcionalidade: Verificar objeto PAREDE INTERNA representado por entidade IFC IF
       Cenario: verifica preenchimento e o valor da propriedade Reference
         Dado que esta entidade IFCWALL tem um conjunto de propriedades PSET_WALLCOMMON com a propriedade Reference
         E que o atributo Name de esta entidade IFCWALL é Parede 15cm
-        Quando o sistema Verificaa ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCWALL
+        Quando o sistema Verifica a ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCWALL
         Entao a propriedade Reference deve estar preenchida
-        E o valor preenchido éstá expresso como IFCIDENTIFIER
+        E o valor preenchido está expresso como IFCIDENTIFIER
         E deve ser CT_PAR_15
 
       Cenario: verificar material Tijolo cerâmico
@@ -204,9 +204,9 @@ Funcionalidade: Verificar objeto PAREDE INTERNA representado por entidade IFC IF
       Cenario: verifica preenchimento e o valor da propriedade Reference
         Dado que esta entidade IFCWALL tem um conjunto de propriedades PSET_WALLCOMMON com a propriedade Reference
         E que o atributo Name de esta entidade IFCWALL é Parede 20cm
-        Quando o sistema Verificaa ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCWALL
+        Quando o sistema Verifica a ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCWALL
         Entao a propriedade Reference deve estar preenchida
-        E o valor preenchido éstá expresso como IFCIDENTIFIER
+        E o valor preenchido está expresso como IFCIDENTIFIER
         E deve ser CT_PAR_20
 
       Cenario: verificar material Tijolo cerâmico
@@ -226,9 +226,9 @@ Funcionalidade: Verificar objeto PAREDE INTERNA representado por entidade IFC IF
       Cenario: verifica preenchimento e o valor da propriedade Reference
         Dado que esta entidade IFCWALL tem um conjunto de propriedades PSET_WALLCOMMON com a propriedade Reference
         E que o atributo Name de esta entidade IFCWALL é Parede 25cm
-        Quando o sistema Verificaa ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCWALL
+        Quando o sistema Verifica a ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCWALL
         Entao a propriedade Reference deve estar preenchida
-        E o valor preenchido éstá expresso como IFCIDENTIFIER
+        E o valor preenchido está expresso como IFCIDENTIFIER
         E deve ser CT_PAR_25
 
       Cenario: verificar material Tijolo cerâmico
@@ -248,9 +248,9 @@ Funcionalidade: Verificar objeto TTRF DE PAREDE representado por entidade IFC IF
       Cenario: verifica preenchimento e o valor da propriedade FireRating
         Dado que esta entidade IFCWALL tem um conjunto de propriedades PSET_WALLCOMMON com a propriedade FireRating
         E que o atributo Name de esta entidade IFCWALL é Parede 10cm
-        Quando o sistema Verificaa ETIQUETA a propriedade usada é FireRating de esta entidade IFCWALL
+        Quando o sistema Verifica a ETIQUETA a propriedade usada é FireRating de esta entidade IFCWALL
         Entao a propriedade FireRating deve estar preenchida
-        E o valor preenchido éstá expresso como IFCLABEL
+        E o valor preenchido está expresso como IFCLABEL
         E deve ser [30 min | 60 min | 90 min | 120 min ]
 
 # ---------------------------------------------------------------------------------------------
@@ -266,9 +266,9 @@ Funcionalidade: Verificar objeto PORTAS representado por entidade IFC IFCDOOR no
       Cenario: verifica preenchimento e o valor da propriedade Reference
         Dado que esta entidade IFCDOOR tem um conjunto de propriedades PSET_DOORCOMMON com a propriedade Reference
         E que o atributo ObjectType de esta entidade IFCDOOR é CT_POR_60
-        Quando o sistema Verificaa ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCDOOR
+        Quando o sistema Verifica a ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCDOOR
         Entao a propriedade Reference deve estar preenchida
-        E o valor preenchido éstá expresso como IFCIDENTIFIER
+        E o valor preenchido está expresso como IFCIDENTIFIER
         E deve ser CT_POR_60
 
       Cenario: verificar material Alumínio
@@ -288,9 +288,9 @@ Funcionalidade: Verificar objeto PORTAS representado por entidade IFC IFCDOOR no
       Cenario: verifica preenchimento e o valor da propriedade Reference
         Dado que esta entidade IFCDOOR tem um conjunto de propriedades PSET_DOORCOMMON com a propriedade Reference
         E que o atributo ObjectType de esta entidade IFCDOOR é CT_POR_70
-        Quando o sistema Verificaa ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCDOOR
+        Quando o sistema Verifica a ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCDOOR
         Entao a propriedade Reference deve estar preenchida
-        E o valor preenchido éstá expresso como IFCIDENTIFIER
+        E o valor preenchido está expresso como IFCIDENTIFIER
         E deve ser CT_POR_70
 
       Cenario: verificar material Alumínio
@@ -310,9 +310,9 @@ Funcionalidade: Verificar objeto PORTAS representado por entidade IFC IFCDOOR no
       Cenario: verifica preenchimento e o valor da propriedade Reference
         Dado que esta entidade IFCDOOR tem um conjunto de propriedades PSET_DOORCOMMON com a propriedade Reference
         E que o atributo ObjectType de esta entidade IFCDOOR é CT_POR_80
-        Quando o sistema Verificaa ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCDOOR
+        Quando o sistema Verifica a ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCDOOR
         Entao a propriedade Reference deve estar preenchida
-        E o valor preenchido éstá expresso como IFCIDENTIFIER
+        E o valor preenchido está expresso como IFCIDENTIFIER
         E deve ser CT_POR_80
 
       Cenario: verificar material Alumínio
@@ -332,9 +332,9 @@ Funcionalidade: Verificar objeto PORTAS representado por entidade IFC IFCDOOR no
       Cenario: verifica preenchimento e o valor da propriedade Reference
         Dado que esta entidade IFCDOOR tem um conjunto de propriedades PSET_DOORCOMMON com a propriedade Reference
         E que o atributo ObjectType de esta entidade IFCDOOR é CT_POR_90
-        Quando o sistema Verificaa ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCDOOR
+        Quando o sistema Verifica a ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCDOOR
         Entao a propriedade Reference deve estar preenchida
-        E o valor preenchido éstá expresso como IFCIDENTIFIER
+        E o valor preenchido está expresso como IFCIDENTIFIER
         E deve ser CT_POR_90
 
       Cenario: verificar material Alumínio
@@ -354,9 +354,9 @@ Funcionalidade: Verificar objeto PORTAS representado por entidade IFC IFCDOOR no
       Cenario: verifica preenchimento e o valor da propriedade Reference
         Dado que esta entidade IFCDOOR tem um conjunto de propriedades PSET_DOORCOMMON com a propriedade Reference
         E que o atributo ObjectType de esta entidade IFCDOOR é CT_POR_120_DUP
-        Quando o sistema Verificaa ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCDOOR
+        Quando o sistema Verifica a ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCDOOR
         Entao a propriedade Reference deve estar preenchida
-        E o valor preenchido éstá expresso como IFCIDENTIFIER
+        E o valor preenchido está expresso como IFCIDENTIFIER
         E deve ser CT_POR_120_DUP
 
       Cenario: verificar material Alumínio
@@ -376,9 +376,9 @@ Funcionalidade: Verificar objeto PORTAS ACÚSTICAS representado por entidade IFC
       Cenario: verifica preenchimento e o valor da propriedade Reference
         Dado que esta entidade IFCDOOR tem um conjunto de propriedades PSET_DOORCOMMON com a propriedade Reference
         E que o atributo ObjectType de esta entidade IFCDOOR é CT_POR_80_ACU
-        Quando o sistema Verificaa ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCDOOR
+        Quando o sistema Verifica a ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCDOOR
         Entao a propriedade Reference deve estar preenchida
-        E o valor preenchido éstá expresso como IFCIDENTIFIER
+        E o valor preenchido está expresso como IFCIDENTIFIER
         E deve ser CT_POR_80_ACU
 
       Cenario: verificar material Alumínio
@@ -398,9 +398,9 @@ Funcionalidade: Verificar objeto PORTAS representado por entidade IFC IFCDOOR no
       Cenario: verifica preenchimento e o valor da propriedade Reference
         Dado que esta entidade IFCDOOR tem um conjunto de propriedades PSET_DOORCOMMON com a propriedade Reference
         E que o atributo ObjectType de esta entidade IFCDOOR é CT_POR_90_VIS
-        Quando o sistema Verificaa ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCDOOR
+        Quando o sistema Verifica a ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCDOOR
         Entao a propriedade Reference deve estar preenchida
-        E o valor preenchido éstá expresso como IFCIDENTIFIER
+        E o valor preenchido está expresso como IFCIDENTIFIER
         E deve ser CT_POR_90_VIS
 
       Cenario: verificar material Alumínio
@@ -418,9 +418,9 @@ Funcionalidade: Verificar objeto JANELAS representado por entidade IFC IFCWINDOW
 
       Cenario: verifica preenchimento e o valor da propriedade Reference
         Dado que esta entidade IFCWINDOW tem um conjunto de propriedades PSET_WINDOWCOMMON com a propriedade Reference
-        Quando o sistema Verificaa ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCWINDOW
+        Quando o sistema Verifica a ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCWINDOW
         Entao a propriedade Reference deve estar preenchida
-        E o valor preenchido éstá expresso como IFCIDENTIFIER
+        E o valor preenchido está expresso como IFCIDENTIFIER
         E deve ser [ CT_JAN_120x120 | CT_JAN_240x120 | CT_JAN_125x60 | CT_JAN_120x300 ]
 
       Cenario: verificar material Alumínio
@@ -440,9 +440,9 @@ Funcionalidade: Verificar objeto ALVENARIAS ESTRUTURAIS representado por entidad
       Cenario: verifica preenchimento e o valor da propriedade LoadBearing
         Dado que esta entidade IFCWALL tem um conjunto de propriedades PSET_WALLCOMMON com a propriedade LoadBearing
         E que o atributo Name de esta entidade IFCWALL é Regex Andar 5.*
-        Quando o sistema Verificaa VALIDADE a propriedade usada é LoadBearing de esta entidade IFCWALL
+        Quando o sistema Verifica a VALIDADE a propriedade usada é LoadBearing de esta entidade IFCWALL
         Entao a propriedade LoadBearing deve estar preenchida
-        E o valor preenchido éstá expresso como IFCBOOLEAN
+        E o valor preenchido está expresso como IFCBOOLEAN
         E deve ser True
 
 # ---------------------------------------------------------------------------------------------
@@ -453,9 +453,9 @@ Funcionalidade: Verificar objeto SÃO PROIBIDAS RAMPAS ACESSÍVEIS COM INCLINAÇ
       Cenario: verifica preenchimento e o valor da propriedade Slope
         Dado que esta entidade IFCRAMPFLIGHT tem um conjunto de propriedades PSET_RAMPFLIGHTCOMMON com a propriedade Slope
         E que o atributo Description de esta entidade IFCRAMPFLIGHT é Rampa acessível
-        Quando o sistema Verificao ÂNGULO DE INCLINAÇÃO a propriedade usada é Slope de esta entidade IFCRAMPFLIGHT
+        Quando o sistema Verifica o ÂNGULO DE INCLINAÇÃO a propriedade usada é Slope de esta entidade IFCRAMPFLIGHT
         Entao a propriedade Slope deve estar preenchida
-        E o valor preenchido éstá expresso como IFCPLANEANGLEMEASURE
+        E o valor preenchido está expresso como IFCPLANEANGLEMEASURE
         E deve ser menor ou igual a 8.33%
 
 # ---------------------------------------------------------------------------------------------
@@ -484,9 +484,9 @@ Funcionalidade: Verificar objeto NÃO USAR TIJOLOS OU BLOCOS DE VIDRO EM PAREDE 
       Cenario: verifica preenchimento e o valor da propriedade Reference
         Dado que esta entidade IFCWALL tem um conjunto de propriedades PSET_WALLCOMMON com a propriedade Reference
         E que o atributo Description de esta entidade IFCWALL é Regex .*(Parede?|parede?|Vedação?|vedação?).*Corta-fogo.*
-        Quando o sistema Verificaa ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCWALL
+        Quando o sistema Verifica a ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCWALL
         Entao a propriedade Reference deve estar preenchida
-        E o valor preenchido éstá expresso como IFCIDENTIFIER
+        E o valor preenchido está expresso como IFCIDENTIFIER
         E não deve ser CT_PAR_TIJ_Vidro
 
       Cenario: verificar material Regex .*(TIJOLOS?|BLOCOS?).*VIDRO.*
@@ -510,9 +510,9 @@ Funcionalidade: Verificar objeto NÃO USAR PVC COMUM PARA ÁGUA QUENTE. EXIGE CP
       Cenario: verifica preenchimento e o valor da propriedade Reference
         Dado que esta entidade IFCPIPESEGMENT tem um conjunto de propriedades PSET_PIPESEGMENTTYPECOMMON com a propriedade Reference
         E que o atributo Description de esta entidade IFCPIPESEGMENT é Tubulação de AQ
-        Quando o sistema Verificaa ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCPIPESEGMENT
+        Quando o sistema Verifica a ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCPIPESEGMENT
         Entao a propriedade Reference deve estar preenchida
-        E o valor preenchido éstá expresso como IFCIDENTIFIER
+        E o valor preenchido está expresso como IFCIDENTIFIER
         E não deve ser Regex .*(^|[^A-Za-z])PVC([^A-Za-z]|$).*
 
 # ---------------------------------------------------------------------------------------------
@@ -523,11 +523,11 @@ Funcionalidade: Verificar objeto NÃO USAR PVC COMUM PARA ÁGUA QUENTE. EXIGE CP
       Cenario: verifica preenchimento e o valor da propriedade Reference
         Dado que esta entidade IFCPIPEFITTING tem um conjunto de propriedades PSET_PIPEFITTINGTYPECOMMON com a propriedade Reference
         E que o atributo Description de esta entidade IFCPIPEFITTING é Tubulação de AQ
-        Quando o sistema Verificaa ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCPIPEFITTING
+        Quando o sistema Verifica a ENTIDADE RELATIVA a propriedade usada é Reference de esta entidade IFCPIPEFITTING
         Entao a propriedade Reference deve estar preenchida
-        E o valor preenchido éstá expresso como IFCIDENTIFIER
+        E o valor preenchido está expresso como IFCIDENTIFIER
         E não deve ser Regex .*(^|[^A-Za-z])PVC([^A-Za-z]|$).*
 # ---------------------------------------------------------------------------------------------
 # Fim do arquivo GHERKIN                                                                       
-# Data de criação: 02/01/2027 09:50:28                                                                      
+# Data de criação: 02/01/2027 10:03:50                                                                      
 # ---------------------------------------------------------------------------------------------
