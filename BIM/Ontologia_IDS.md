@@ -2,13 +2,13 @@
 type: IDS
 título: Arquivo de consulta do tema IDS
 autor: Prof. José Luis Menegotto (UFRJ/POLI/DEG)
-data: 02/01/2027 9:34:32
+data: 02/01/2027 9:40:47
 ---
 ```yaml
 
 Ontologia: 
   Informação: 
-    DataHora: "02/01/2027 9:33:35"
+    DataHora: "02/01/2027 9:39:52"
     Projeto-Cidade: "Rio de Janeiro"
     Projeto-Endereço: "Athos da Silveira Ramos 149"
     Projeto-Prédio: "Centro de Tecnologia"
@@ -3558,13 +3558,13 @@ Ontologia:
   Individuos:
     - Indivíduo:
       Nome: BR_NACIONAL
-      Classe: De.Especificação.BR
+      Tipo: De.Especificação.BR
       Fatos:
         descrição: "Conteiner principal da Especificação mínima de requisitos BIM para projetos da administração publica (Em desenvolvimento)."
 
     - Indivíduo:
       Nome: IDS_Projeto_A
-      Classe: Raiz.IDS
+      Tipo: Raiz.IDS
       Fatos:
         ids.seção.especificação: "raiz IDS"
         método.revit: "IDS_IDS_Abre"
@@ -3575,7 +3575,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_de_Ambientes
-      Classe: Requisito.Espacial
+      Tipo: Requisito.Espacial
       Fatos:
         é.pertencente.a: "IDS_Projeto_A"
         ids.descrição: "Conteiner de especificação dos Ambientes do projeto"
@@ -3583,7 +3583,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_Amb_01
-      Classe: Requisito.Ambiente
+      Tipo: Requisito.Ambiente
       Fatos:
         é.pertencente.a: "Req_de_Ambientes"
         ids.seção.especificação: "especificação"
@@ -3614,7 +3614,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_Amb_02
-      Classe: Requisito.Ambiente
+      Tipo: Requisito.Ambiente
       Fatos:
         é.pertencente.a: "Req_de_Ambientes"
         ids.seção.especificação: "especificação"
@@ -3645,7 +3645,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_Amb_03
-      Classe: Requisito.Ambiente
+      Tipo: Requisito.Ambiente
       Fatos:
         é.pertencente.a: "Req_de_Ambientes"
         ids.seção.especificação: "especificação"
@@ -3676,7 +3676,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_Amb_04
-      Classe: Requisito.Ambiente
+      Tipo: Requisito.Ambiente
       Fatos:
         é.pertencente.a: "Req_de_Ambientes"
         ids.seção.especificação: "especificação"
@@ -3707,7 +3707,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_de_Materiais
-      Classe: Requisito.Materiais
+      Tipo: Requisito.Materiais
       Fatos:
         é.pertencente.a: "IDS_Projeto_A"
         ids.descrição: "Conteiner de especificação dos Materiais do projeto"
@@ -3715,7 +3715,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_Mat_01
-      Classe: Requisito.Material
+      Tipo: Requisito.Material
       Fatos:
         é.pertencente.a: "Req_de_Materiais"
         ids.seção.especificação: "especificação"
@@ -3742,7 +3742,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_Mat_02
-      Classe: Requisito.Material
+      Tipo: Requisito.Material
       Fatos:
         é.pertencente.a: "Req_de_Materiais"
         ids.seção.especificação: "especificação"
@@ -3769,7 +3769,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_Mat_03
-      Classe: Requisito.Material
+      Tipo: Requisito.Material
       Fatos:
         é.pertencente.a: "Req_de_Materiais"
         ids.seção.especificação: "especificação"
@@ -3796,7 +3796,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_Mat_04
-      Classe: Requisito.Material
+      Tipo: Requisito.Material
       Fatos:
         é.pertencente.a: "Req_de_Materiais"
         ids.seção.especificação: "especificação"
@@ -3823,7 +3823,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_Mat_05
-      Classe: Requisito.Material
+      Tipo: Requisito.Material
       Fatos:
         é.pertencente.a: "Req_de_Materiais"
         ids.seção.especificação: "especificação"
@@ -3850,7 +3850,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_de_Paredes
-      Classe: Requisito.Alvenarias
+      Tipo: Requisito.Alvenarias
       Fatos:
         é.pertencente.a: "IDS_Projeto_A"
         ids.descrição: "Conteiner de especificação das Paredes do projeto"
@@ -3858,7 +3858,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_Par_01
-      Classe: Requisito.Parede
+      Tipo: Requisito.Parede
       Fatos:
         é.pertencente.a: "Req_de_Paredes"
         ids.seção.especificação: "especificação"
@@ -3890,7 +3890,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_Par_02
-      Classe: Requisito.Parede
+      Tipo: Requisito.Parede
       Fatos:
         é.pertencente.a: "Req_de_Paredes"
         ids.seção.especificação: "especificação"
@@ -3922,7 +3922,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_Par_03
-      Classe: Requisito.Parede
+      Tipo: Requisito.Parede
       Fatos:
         é.pertencente.a: "Req_de_Paredes"
         ids.seção.especificação: "especificação"
@@ -3954,7 +3954,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_Par_04
-      Classe: Requisito.Parede
+      Tipo: Requisito.Parede
       Fatos:
         é.pertencente.a: "Req_de_Paredes"
         ids.seção.especificação: "especificação"
@@ -3986,7 +3986,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_de_Bombeiros
-      Classe: Requisito.Segurança
+      Tipo: Requisito.Segurança
       Fatos:
         é.pertencente.a: "IDS_Projeto_A"
         ids.descrição: "Conteiner de especificação de Incêndio do projeto"
@@ -3994,7 +3994,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_Inc_01
-      Classe: Requisito.Incêndio
+      Tipo: Requisito.Incêndio
       Fatos:
         é.pertencente.a: "Req_de_Bombeiros"
         ids.seção.especificação: "especificação"
@@ -4026,7 +4026,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_de_Portas
-      Classe: Requisito.Esquadrias
+      Tipo: Requisito.Esquadrias
       Fatos:
         é.pertencente.a: "IDS_Projeto_A"
         ids.descrição: "Conteiner de especificação de Portas do projeto"
@@ -4034,7 +4034,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_Por_01
-      Classe: Requisito.Porta
+      Tipo: Requisito.Porta
       Fatos:
         é.pertencente.a: "Req_de_Portas"
         ids.seção.especificação: "especificação"
@@ -4067,7 +4067,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_Por_02
-      Classe: Requisito.Porta
+      Tipo: Requisito.Porta
       Fatos:
         é.pertencente.a: "Req_de_Portas"
         ids.seção.especificação: "especificação"
@@ -4100,7 +4100,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_Por_03
-      Classe: Requisito.Porta
+      Tipo: Requisito.Porta
       Fatos:
         é.pertencente.a: "Req_de_Portas"
         ids.seção.especificação: "especificação"
@@ -4133,7 +4133,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_Por_04
-      Classe: Requisito.Porta
+      Tipo: Requisito.Porta
       Fatos:
         é.pertencente.a: "Req_de_Portas"
         ids.seção.especificação: "especificação"
@@ -4166,7 +4166,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_Por_05
-      Classe: Requisito.Porta
+      Tipo: Requisito.Porta
       Fatos:
         é.pertencente.a: "Req_de_Portas"
         ids.seção.especificação: "especificação"
@@ -4199,7 +4199,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_Por_06
-      Classe: Requisito.Porta
+      Tipo: Requisito.Porta
       Fatos:
         é.pertencente.a: "Req_de_Portas"
         ids.seção.especificação: "especificação"
@@ -4232,7 +4232,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_Por_07
-      Classe: Requisito.Porta
+      Tipo: Requisito.Porta
       Fatos:
         é.pertencente.a: "Req_de_Portas"
         ids.seção.especificação: "especificação"
@@ -4265,7 +4265,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_de_Janelas
-      Classe: Requisito.Esquadrias
+      Tipo: Requisito.Esquadrias
       Fatos:
         é.pertencente.a: "IDS_Projeto_A"
         ids.descrição: "Conteiner de especificação de Janelas do projeto"
@@ -4273,7 +4273,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_Jan_01
-      Classe: Requisito.Janela
+      Tipo: Requisito.Janela
       Fatos:
         é.pertencente.a: "Req_de_Janelas"
         ids.seção.especificação: "especificação"
@@ -4302,7 +4302,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_Prediais
-      Classe: Requisito.Predial
+      Tipo: Requisito.Predial
       Fatos:
         é.pertencente.a: "IDS_Projeto_A"
         ids.descrição: "Conteiner de especificação de alvenaria estrurural do projeto"
@@ -4310,7 +4310,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_Predial_01
-      Classe: Requisito.Construtivo
+      Tipo: Requisito.Construtivo
       Fatos:
         é.pertencente.a: "Req_Prediais"
         ids.seção.especificação: "especificação"
@@ -4342,7 +4342,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_de_Proibidos
-      Classe: Requisito.Proibido
+      Tipo: Requisito.Proibido
       Fatos:
         é.pertencente.a: "IDS_Projeto_A"
         ids.descrição: "Conteiner de especificações Proibidas"
@@ -4350,7 +4350,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_Uso_Proibido_01
-      Classe: Evitar.Uso
+      Tipo: Evitar.Uso
       Fatos:
         é.pertencente.a: "Req_de_Proibidos"
         ids.seção.especificação: "especificação"
@@ -4374,7 +4374,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_Mat_Proibido_01
-      Classe: Evitar.Material
+      Tipo: Evitar.Material
       Fatos:
         é.pertencente.a: "Req_de_Proibidos"
         ids.seção.especificação: "especificação"
@@ -4396,7 +4396,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_Mat_Proibido_02
-      Classe: Evitar.Material
+      Tipo: Evitar.Material
       Fatos:
         é.pertencente.a: "Req_de_Proibidos"
         ids.seção.especificação: "especificação"
@@ -4418,7 +4418,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_Mat_Proibido_03
-      Classe: Evitar.Material
+      Tipo: Evitar.Material
       Fatos:
         é.pertencente.a: "Req_de_Proibidos"
         ids.seção.especificação: "especificação"
@@ -4444,7 +4444,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_Mat_Proibido_04
-      Classe: Evitar.Material
+      Tipo: Evitar.Material
       Fatos:
         é.pertencente.a: "Req_de_Proibidos"
         ids.seção.especificação: "especificação"
@@ -4464,7 +4464,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_Mat_Proibido_05
-      Classe: Evitar.Material
+      Tipo: Evitar.Material
       Fatos:
         é.pertencente.a: "Req_de_Proibidos"
         ids.seção.especificação: "especificação"
@@ -4489,7 +4489,7 @@ Ontologia:
 
     - Indivíduo:
       Nome: Req_Mat_Proibido_06
-      Classe: Evitar.Material
+      Tipo: Evitar.Material
       Fatos:
         é.pertencente.a: "Req_de_Proibidos"
         ids.seção.especificação: "especificação"
